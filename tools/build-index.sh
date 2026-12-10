@@ -135,9 +135,6 @@ summary:hover{color:var(--tp)}
 .empty{padding:0 18px;margin:0;font-size:13px;color:var(--mu)}
 .foot{margin:18px 18px 0;padding-top:14px;border-top:1px solid var(--grid);
  font-size:11px;line-height:1.5;color:var(--mu)}
- color:var(--ts);font-size:13px;text-decoration:none}
- border:1px solid var(--grid);border-radius:12px;background:var(--surface);color:var(--tp);overflow:hidden}
- padding:10px 10px 10px 16px;border-bottom:1px solid var(--grid);font-size:14px}
 .stage{flex:1;min-width:0}
 iframe{display:block;width:100%;height:100%;border:0;background:var(--plane)}
 .blank{padding:40px 24px;color:var(--mu)}
