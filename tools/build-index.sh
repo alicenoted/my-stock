@@ -20,6 +20,10 @@ scan() {
   done | sort -r | awk -F'\t' '!seen[$1]++'
 }
 
+# 依檔案內容算的短版本號,接在連結後面(?v=...)。
+# 報告內容一改,網址就變,瀏覽器不會拿快取裡的舊版(GitHub Pages 會快取 10 分鐘)。
+ver() { git hash-object "$1" 2>/dev/null | cut -c1-8; }
+
 # 有幾行(空字串算 0 行——wc -l 對空字串會回 1,不能直接用)
 count() {
   if [ -z "$1" ]; then echo 0; else printf '%s\n' "$1" | wc -l | tr -d ' '; fi
@@ -47,7 +51,7 @@ group() {
       tag='<span class="tag">最新</span>'
       if [ "$is_default" = "1" ]; then cls=' class="on"'; fi
     fi
-    row="<li><a${cls} href=\"${f}\" data-view=\"${pre}-${d}\" data-title=\"${label} ${pretty}\">${pretty}${tag}</a></li>"$'\n'
+    row="<li><a${cls} href=\"${f}?v=$(ver "$f")\" data-view=\"${pre}-${d}\" data-title=\"${label} ${pretty}\">${pretty}${tag}</a></li>"$'\n'
     if [ "$n" -le "$RECENT" ]; then out+="$row"; else more+="$row"; fi
   done <<< "$list"
 
@@ -94,7 +98,7 @@ nav_pre=$(group "每日盤前分析" pre "盤前分析" "$pre_list" "$default_pr
 nav_etf=$(group "ETF 每日追蹤" etf "ETF 每日追蹤" "$etf_list" "$etf_default")
 
 if [ -n "$first_src" ]; then
-  stage="<iframe id=\"view\" src=\"${first_src}\" title=\"${first_title}\"></iframe>"
+  stage="<iframe id=\"view\" src=\"${first_src}?v=$(ver "$first_src")\" title=\"${first_title}\"></iframe>"
 else
   stage='<p class="blank">還沒有任何報告。每個交易日早上由 Claude 排程產生後會出現在左側。</p>'
 fi
