@@ -1,5 +1,157 @@
 {
   "_說明": "我的持股清單。晨報排程每天讀這個檔案。改持股只要改這裡：新增/刪除一筆、改成本或股數，commit 後隔天晨報就會用新的。avg_cost 是每股平均成本（元），shares 是股數（1 張 = 1000 股）。group 是族群（例如 晶圓代工、IC設計/ASIC、AI伺服器ODM、散熱與電源、PCB、IC載板(ABF/BT)、CCL與上游材料），us_peers 是對照的美股代號，stop_loss / take_profit 沒設就填 null。status 可填 持有中 或 觀察中（觀察中不計入損益）。",
   "updated": "2026-12-10",
-  "holdings": []
+  "holdings": [
+    {
+      "code": "0050",
+      "name": "元大台灣50",
+      "group": "ETF（市值型）",
+      "avg_cost": 82.9,
+      "shares": 7444,
+      "us_peers": [
+        "TSM",
+        "^SOX",
+        "^GSPC"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "00922",
+      "name": "國泰台灣領袖50",
+      "group": "ETF（市值型）",
+      "avg_cost": 36.54,
+      "shares": 4000,
+      "us_peers": [
+        "TSM",
+        "^SOX",
+        "^GSPC"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "00923",
+      "name": "群益台ESG低碳50",
+      "group": "ETF（市值型）",
+      "avg_cost": 41.36,
+      "shares": 250,
+      "us_peers": [
+        "TSM",
+        "^SOX",
+        "^GSPC"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "2327",
+      "name": "國巨",
+      "group": "被動元件",
+      "avg_cost": 570.14,
+      "shares": 311,
+      "us_peers": [
+        "VSH",
+        "APH",
+        "TEL"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "group": "晶圓代工",
+      "avg_cost": 1437.91,
+      "shares": 155,
+      "us_peers": [
+        "TSM",
+        "NVDA",
+        "^SOX"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "2357",
+      "name": "華碩",
+      "group": "AI伺服器ODM",
+      "avg_cost": 879.25,
+      "shares": 150,
+      "us_peers": [
+        "DELL",
+        "HPQ",
+        "SMCI"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "group": "IC設計/ASIC",
+      "avg_cost": 4336.43,
+      "shares": 14,
+      "us_peers": [
+        "QCOM",
+        "AVGO",
+        "ARM"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "6231",
+      "name": "系微",
+      "group": "軟體/BIOS",
+      "avg_cost": 250.35,
+      "shares": 100,
+      "us_peers": [
+        "DELL",
+        "HPQ",
+        "INTC"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "6488",
+      "name": "環球晶",
+      "group": "半導體設備材料",
+      "avg_cost": 823.89,
+      "shares": 57,
+      "us_peers": [
+        "AMAT",
+        "TXN",
+        "^SOX"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    },
+    {
+      "code": "8299",
+      "name": "群聯",
+      "group": "記憶體",
+      "avg_cost": 1952.98,
+      "shares": 42,
+      "us_peers": [
+        "MU",
+        "SNDK",
+        "WDC"
+      ],
+      "stop_loss": null,
+      "take_profit": null,
+      "status": "持有中"
+    }
+  ],
+  "cost_basis": "券商「平均成本（扣息）」，2026-12-10 14:20 庫存截圖；總持有成本 1,520,380 元"
 }
