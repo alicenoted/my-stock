@@ -57,7 +57,7 @@
 https://mopsov.twse.com.tw/mops/web/ajax_t05st01?encodeURIComponent=1&step=1&firstin=1&off=1&queryName=co_id&inpuType=co_id&TYPEK=all&co_id=2330&year=115&month=09&b_date=24&e_date=29
 ```
 
-先用 bash 的 curl／python 直接打（環境網路要允許 `mopsov.twse.com.tw`）；被擋再用 WebFetch。跨月時分兩次查（`month` 只吃單月）。
+先用 bash 的 curl／python 直接打（環境網路要允許 `mopsov.twse.com.tw`）；被擋再用 WebFetch。每檔之間間隔 2 秒以上；回「因為安全性考量，您所執行的頁面無法呈現」代表被網站安全機制擋下，**不要改 User-Agent 或用其他方式繞過**，直接標「未查」。跨月時分兩次查（`month` 只吃單月）。
 
 1. **持股逐檔查。** 範圍是上一交易日 13:30 至今日 07:30；遇連假要涵蓋整段休市期間。
 2. 只收：收購／被收購、合併、入股／被投資、私募、公開收購、下市／下櫃、處置股／注意股、董事會重大決議（增資、減資、庫藏股、處分資產）、重大合約或訂單、重大營收異常。
