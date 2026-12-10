@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>我的台股每日追蹤</title>
+<style>
+:root{color-scheme:light dark;
+ --plane:#f9f9f7;--surface:#fcfcfb;--tp:#0b0b0b;--ts:#52514e;--mu:#898781;
+ --grid:#e1e0d9;--acc:#2a78d6;--hi:rgba(11,11,11,.05)}
+@media (prefers-color-scheme:dark){:root{
+ --plane:#0d0d0d;--surface:#1a1a19;--tp:#fff;--ts:#c3c2b7;--mu:#898781;
+ --grid:#2c2c2a;--acc:#3987e5;--hi:rgba(255,255,255,.06)}}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--plane);color:var(--tp);
+ font:15px/1.6 system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif}
+.app{display:flex;height:100%}
+.side{flex:0 0 250px;width:250px;background:var(--surface);border-right:1px solid var(--grid);
+ overflow-y:auto;padding:20px 0 24px}
+.brand{padding:0 18px 10px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--mu);margin-top:2px}
+.grp{padding:12px 0 2px}
+.grp-h{padding:0 18px 6px;font-size:12px;color:var(--mu)}
+.side ul{list-style:none;margin:0;padding:0}
+.side a{display:flex;justify-content:space-between;align-items:center;gap:8px;
+ padding:6px 18px;color:var(--ts);text-decoration:none;font-size:14px;
+ font-variant-numeric:tabular-nums;border-left:2px solid transparent}
+.side a:hover{background:var(--hi);color:var(--tp)}
+.side a.on{color:var(--acc);border-left-color:var(--acc);background:var(--hi);font-weight:500}
+.tag{font-size:11px;color:var(--mu)}
+.side a.on .tag{color:var(--acc)}
+summary{padding:6px 18px;font-size:12px;color:var(--mu);cursor:pointer}
+summary:hover{color:var(--tp)}
+.empty{padding:0 18px;margin:0;font-size:13px;color:var(--mu)}
+.foot{margin:18px 18px 0;padding-top:14px;border-top:1px solid var(--grid);
+ font-size:11px;line-height:1.5;color:var(--mu)}
+ color:var(--ts);font-size:13px;text-decoration:none}
+ border:1px solid var(--grid);border-radius:12px;background:var(--surface);color:var(--tp);overflow:hidden}
+ padding:10px 10px 10px 16px;border-bottom:1px solid var(--grid);font-size:14px}
+.stage{flex:1;min-width:0}
+iframe{display:block;width:100%;height:100%;border:0;background:var(--plane)}
+.blank{padding:40px 24px;color:var(--mu)}
+@media (max-width:760px){
+ .app{flex-direction:column}
+ .side{flex:0 0 auto;width:auto;border-right:0;border-bottom:1px solid var(--grid);
+  display:flex;align-items:flex-start;gap:14px;overflow-x:auto;padding:12px 0}
+ .brand{padding:0 14px;white-space:nowrap}
+ .brand small{display:none}
+ .grp{padding:0}
+ .grp-h{padding:0 10px 2px}
+ .side ul{display:flex;gap:2px}
+ .side a{border-left:0;border-bottom:2px solid transparent;padding:2px 10px;white-space:nowrap}
+ .side a.on{border-bottom-color:var(--acc);border-left-color:transparent}
+ .side details{display:none}
+ .foot{display:none}
+ .stage{flex:1;min-height:0}
+}
+</style></head>
+<body><div class="app">
+<aside class="side">
+<div class="brand">我的台股每日追蹤<small>盤前分析＋我的持股 × 主動式 ETF 資金流</small></div>
+<div class="grp">
+<div class="grp-h">每日盤前分析</div>
+<p class="empty">尚無內容</p>
+</div>
+<div class="grp">
+<div class="grp-h">ETF 每日追蹤</div>
+<ul>
+<li><a class="on" href="reports/20261210.html" data-view="etf-20261210" data-title="ETF 每日追蹤 2026-12-10">2026-12-10<span class="tag">最新</span></a></li>
+<li><a href="reports/20261209.html" data-view="etf-20261209" data-title="ETF 每日追蹤 2026-12-09">2026-12-09</a></li>
+<li><a href="reports/20261208.html" data-view="etf-20261208" data-title="ETF 每日追蹤 2026-12-08">2026-12-08</a></li>
+<li><a href="reports/20261207.html" data-view="etf-20261207" data-title="ETF 每日追蹤 2026-12-07">2026-12-07</a></li>
+<li><a href="reports/20261204.html" data-view="etf-20261204" data-title="ETF 每日追蹤 2026-12-04">2026-12-04</a></li>
+<li><a href="reports/20261203.html" data-view="etf-20261203" data-title="ETF 每日追蹤 2026-12-03">2026-12-03</a></li>
+<li><a href="reports/20261202.html" data-view="etf-20261202" data-title="ETF 每日追蹤 2026-12-02">2026-12-02</a></li>
+<li><a href="reports/20261201.html" data-view="etf-20261201" data-title="ETF 每日追蹤 2026-12-01">2026-12-01</a></li>
+</ul>
+<details><summary>更多 12 筆</summary>
+<ul>
+<li><a href="reports/20261130.html" data-view="etf-20261130" data-title="ETF 每日追蹤 2026-11-30">2026-11-30</a></li>
+<li><a href="reports/20261127.html" data-view="etf-20261127" data-title="ETF 每日追蹤 2026-11-27">2026-11-27</a></li>
+<li><a href="reports/20261126.html" data-view="etf-20261126" data-title="ETF 每日追蹤 2026-11-26">2026-11-26</a></li>
+<li><a href="reports/20261125.html" data-view="etf-20261125" data-title="ETF 每日追蹤 2026-11-25">2026-11-25</a></li>
+<li><a href="reports/20261124.html" data-view="etf-20261124" data-title="ETF 每日追蹤 2026-11-24">2026-11-24</a></li>
+<li><a href="reports/20261123.html" data-view="etf-20261123" data-title="ETF 每日追蹤 2026-11-23">2026-11-23</a></li>
+<li><a href="reports/20261120.html" data-view="etf-20261120" data-title="ETF 每日追蹤 2026-11-20">2026-11-20</a></li>
+<li><a href="reports/20261119.html" data-view="etf-20261119" data-title="ETF 每日追蹤 2026-11-19">2026-11-19</a></li>
+<li><a href="reports/20261118.html" data-view="etf-20261118" data-title="ETF 每日追蹤 2026-11-18">2026-11-18</a></li>
+<li><a href="reports/20261117.html" data-view="etf-20261117" data-title="ETF 每日追蹤 2026-11-17">2026-11-17</a></li>
+<li><a href="reports/20261116.html" data-view="etf-20261116" data-title="ETF 每日追蹤 2026-11-16">2026-11-16</a></li>
+<li><a href="reports/20261113.html" data-view="etf-20261113" data-title="ETF 每日追蹤 2026-11-13">2026-11-13</a></li>
+</ul>
+</details>
+</div>
+<p class="foot">資料來源 etfedge.xyz｜報告由 Claude 每日排程產生。<br>
+本站為事實彙整與分類統計,不構成投資建議。</p>
+</aside>
+<main class="stage"><iframe id="view" src="reports/20261210.html" title="ETF 每日追蹤 2026-12-10"></iframe></main>
+</div>
+<script>
+(function(){
+  var frame=document.getElementById('view');
+  if(!frame)return;
+  var links=[].slice.call(document.querySelectorAll('.side a[data-view]'));
+  function show(a,push){
+    frame.src=a.getAttribute('href');
+    frame.title=a.getAttribute('data-title');
+    links.forEach(function(x){x.classList.toggle('on',x===a)});
+    document.title=a.getAttribute('data-title')+'｜我的台股每日追蹤';
+    if(push)history.replaceState(null,'','#'+a.getAttribute('data-view'));
+  }
+  links.forEach(function(a){
+    a.addEventListener('click',function(e){
+      // 讓 cmd/ctrl/中鍵點擊維持「開新分頁看完整報告」的預設行為
+      if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+      e.preventDefault();
+      show(a,true);
+      if(window.innerWidth<=760)frame.scrollIntoView({block:'start'});
+    });
+  });
+  var h=location.hash.slice(1);
+  if(h){
+    var target=links.filter(function(a){return a.getAttribute('data-view')===h})[0];
+    if(target)show(target,false);
+  }
+  // 報告頁底部有「回總覽」連結,在框架內看是多餘的,載入後移除。
+  frame.addEventListener('load',function(){
+    try{
+      var d=frame.contentDocument;
+      if(!d)return;
+      [].slice.call(d.querySelectorAll('a[href$="index.html"]')).forEach(function(el){
+        (el.closest('p')||el).remove();
+      });
+    }catch(err){}
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,5 @@
+{
+  "_說明": "我的持股清單。晨報排程每天讀這個檔案。改持股只要改這裡：新增/刪除一筆、改成本或股數，commit 後隔天晨報就會用新的。avg_cost 是每股平均成本（元），shares 是股數（1 張 = 1000 股）。group 是族群（例如 晶圓代工、IC設計/ASIC、AI伺服器ODM、散熱與電源、PCB、IC載板(ABF/BT)、CCL與上游材料），us_peers 是對照的美股代號，stop_loss / take_profit 沒設就填 null。status 可填 持有中 或 觀察中（觀察中不計入損益）。",
+  "updated": "2026-12-10",
+  "holdings": []
+}
