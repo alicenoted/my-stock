@@ -4,7 +4,7 @@
 
 # 主動式 ETF 資金流｜每日排程 Prompt
 
-每個交易日清晨，依前一交易日 22 檔台股主動式 ETF 的持股異動，產出 `reports/YYYYMMDD.html`（YYYYMMDD 是台北時間的執行日）。
+每一盤夜盤收盤後的早上（週二到週六），依前一交易日 22 檔台股主動式 ETF 的持股異動，產出 `reports/YYYYMMDD.html`。YYYYMMDD 用**目標交易日**，算法和晨報相同（見 `tools/premarket-prompt.md` 開頭）：週二到週五是當天，週六執行時是下週一。
 報告是**公開資料的事實彙整與分類統計**，不寫買賣建議。
 
 ## 一、資料
