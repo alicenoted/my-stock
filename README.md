@@ -6,7 +6,7 @@
 
 ## 每日盤前分析
 
-開盤前的重點整理，頁面結構與原作者完全相同（固定 8 節）：今日結論、關鍵數據看板、籌碼與過熱、今天發生了什麼（事件與產業影響）、產業轉強轉弱一覽、**我的持股：今日開盤**、起漲點追蹤、今日紀律提醒。版型在 `tools/premarket-template.html`。
+開盤前的重點整理，頁面結構比照原作者（固定 10 節）：今日結論、關鍵數據看板、籌碼與過熱、今天發生了什麼（事件與產業影響）、產業轉強轉弱一覽、**我的持股：今日開盤**（佔比、開盤估、損益%、重訊）、三情境與關鍵價位、起漲點追蹤、今日紀律提醒、上次命中。版型在 `tools/premarket-template.html`。
 
 ## ETF 每日追蹤
 
@@ -25,7 +25,7 @@
 | 路徑 | 內容 |
 |---|---|
 | `premarket/YYYYMMDD.html` | 盤前晨報 |
-| `tools/premarket-template.html` | 盤前晨報版型（CSS 與 8 節結構，比照原作者） |
+| `tools/premarket-template.html` | 盤前晨報版型（CSS 與 10 節結構，比照原作者） |
 | `reports/YYYYMMDD.html` | ETF 每日追蹤（前 20 份沿用原作者的歷史報告，供起漲點掃描暖機） |
 | `data/holdings.json` | 我的持股（手動維護） |
 | `data/holdings-close.json` | 持股最新收盤（排程回填） |

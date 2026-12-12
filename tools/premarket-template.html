@@ -8,8 +8,9 @@
 ================================================================================
   盤前晨報 — 版面樣板（唯一真相來源）
   結構與 CSS 完全比照 romanlee821116/daily-stock-analysis-report 的 premarket/ 頁面。
-  排程產報告時：CSS 原樣複製、不得改動；8 個 <h2> 的標題文字、順序、元件一律照抄，
-  只替換 {{...}} 佔位與範例列。h2 編號由 CSS counter 自動產生，標題裡不要再寫「①」。
+  排程產報告時：CSS 原樣複製、不得改動；10 個 <h2> 的標題文字、順序、元件一律照抄，
+  只替換 {{...}} 佔位與範例列。
+  第 1～6、8、9 節與原作者相同；第 7 節「三情境與關鍵價位」、第 10 節「上次命中」是本站保留的區塊。h2 編號由 CSS counter 自動產生，標題裡不要再寫「①」。
 
   紅漲綠跌：上漲用 class="up"、下跌用 class="down"、中性／不給方向用 class="mut"。
 
@@ -23,15 +24,18 @@
                          .ev.strong／.ev.weak／.ev.mixed，3～6 則；每則 chip → h3 → p → .rel「關係到你的持股」
                          與持股無關時用 <div class="rel none">
   5. 產業轉強轉弱一覽    表（產業／今日／為什麼／我的持股），依 轉強→偏強→不給方向→偏弱→轉弱 排序
-  6. 我的持股：今日開盤  表（標的／佔比／前收／開盤估／收盤方向／一句話），依佔比由大到小
-                         ＋ .note（組合層級／結構盲點／主觀推估聲明）
-  7. 起漲點追蹤（規則掃描）
+  6. 我的持股：今日開盤  表（個股／佔比／前收／開盤估／損益%／方向／主因／重訊），依佔比由大到小
+                         ＋ .note（組合層級：含開盤估組合損益與總損益／結構盲點／主觀推估聲明）
+  7. 三情境與關鍵價位    .leadgrid 3 格（保守／基準／樂觀 + 機率）＋ 表（支撐 2／支撐 1／多空分界／壓力 1／壓力 2）
+                         ＋ p.small 盤中重點看
+  8. 起漲點追蹤（規則掃描）
                          表（代號名稱／主題／狀態／收盤／突破價／停損參考／排序分／一句話）＋ 2 個 p.small
-  8. 今日紀律提醒        ul.disc：開盤後看什麼／關鍵價位／部位提醒／結算日／未來 5 個交易日
+  9. 今日紀律提醒        ul.disc：開盤後看什麼／關鍵價位／部位提醒／結算日／未來 5 個交易日
+ 10. 上次命中            .card 內 ul.disc 兩條：命中結果／今天因此做的調整
   footer                 h3+p 四組：資料時點／本次未取得／資料來源／免責聲明
 
   頁首提示框（選用）：週六提前產出、補產、或週一「開盤前更新」時，在 </header> 與第一個 <h2>
-  之間放 <div class="note">…</div>，≤2 句。這不是一節，不影響 8 節編號。
+  之間放 <div class="note">…</div>，≤2 句。這不是一節，不影響 10 節編號。
 ================================================================================
 -->
 <style>
@@ -156,14 +160,27 @@ footer p{font-size:12px;color:var(--text2);margin:0}
 
 <h2>我的持股：今日開盤</h2>
 <div class="tw"><table>
-<tr><th>標的</th><th class="n">佔比</th><th class="n">前收</th><th class="n">開盤估</th><th>收盤方向</th><th>一句話</th></tr>
-<tr><td><b>{{代號 名稱}}</b></td><td class="n">{{}}</td><td class="n">{{}}</td><td class="n">{{}}</td><td class="dir {{up|down|mut}}">{{強|弱|平|不給方向}}</td><td>{{含損益或重訊}}</td></tr>
+<tr><th>個股</th><th class="n">佔比</th><th class="n">前收</th><th class="n">開盤估</th><th class="n">損益%</th><th>方向</th><th>主因</th><th>重訊</th></tr>
+<tr><td><b>{{代號}}</b> {{名稱}}</td><td class="n">{{}}</td><td class="n">{{}}</td><td class="n">{{}}</td><td class="n {{up|down}}">{{+x.x%}}</td><td class="dir {{up|down|mut}}">{{強|弱|中性|不給方向}}</td><td>{{≤15 字}}</td><td>{{M/D 公告…|無|未查|—（ETF）}}</td></tr>
 </table></div>
 <div class="note">
-<p><b>組合層級：</b>{{}}</p>
+<p><b>組合層級：</b>{{集中度}}。開盤估組合 {{±元（±%）}}；前收市值 {{}} 元，帳面損益 {{±元（±%）}}。</p>
 <p><b>結構盲點：</b>{{}}</p>
 <p class="mut">以上為主觀推估，非投資建議。</p>
 </div>
+
+<h2>三情境與關鍵價位</h2>
+<div class="leadgrid">
+<div><div class="k">保守 {{機率}}%</div><div class="v">{{區間}}</div><div class="c">{{≤2 句觸發條件}}</div></div>
+<div><div class="k">基準 {{機率}}%</div><div class="v">{{區間}}</div><div class="c">{{}}</div></div>
+<div><div class="k">樂觀 {{機率}}%</div><div class="v">{{區間}}</div><div class="c">{{}}</div></div>
+</div>
+<div class="tw"><table>
+<tr><th></th><th class="n">支撐 2</th><th class="n">支撐 1</th><th class="n">多空分界</th><th class="n">壓力 1</th><th class="n">壓力 2</th></tr>
+<tr><td>加權</td><td class="n">{{}}</td><td class="n">{{}}</td><td class="n"><b>{{}}</b></td><td class="n">{{}}</td><td class="n">{{}}</td></tr>
+<tr><td>台積電</td><td class="n">{{}}</td><td class="n">{{}}</td><td class="n"><b>{{}}</b></td><td class="n">{{}}</td><td class="n">{{}}</td></tr>
+</table></div>
+<p class="small">盤中重點看：① {{}}；② {{}}；③ {{}}　機率為主觀判斷。</p>
 
 <h2>起漲點追蹤（規則掃描）</h2>
 <div class="tw"><table>
@@ -181,6 +198,9 @@ footer p{font-size:12px;color:var(--text2);margin:0}
 <li>{{結算日}}</li>
 <li><b>未來 5 個交易日：</b>{{}}</li>
 </ul>
+
+<h2>上次命中</h2>
+<div class="card"><ul class="disc"><li>{{M/D：定調命中與否；加權開盤誤差；台積電開盤誤差；持股開盤命中 x/N；最大落差}}</li><li>{{今天因此做了什麼調整}}</li></ul></div>
 
 <footer>
 <h3>資料時點</h3>
