@@ -12,3 +12,4 @@ data/etf-raw/
 data/scan/scan.log
 data/*.log
 data/scan/.daily.lock/
+__pycache__/

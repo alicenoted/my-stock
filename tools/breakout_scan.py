@@ -371,6 +371,17 @@ def _strip(h: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]*>", " ", _html.unescape(h))).strip()
 
 
+# 報告裡的負號有好幾種寫法：一般連字號 -、數學減號 −（U+2212）、en dash –、全形－。
+# 只認 - 的話，「−5.81」會被讀成 +5.81，賣超變買超（2026-12-12 在 12/11 報告踩到）。
+_MINUS = str.maketrans({"\u2212": "-", "\u2013": "-", "\ufe63": "-", "\uff0d": "-"})
+
+
+def _signed_num(x):
+    t = _strip(x).translate(_MINUS).replace(",", "").replace("+", "")
+    m = re.search(r"-?\d+(?:\.\d+)?", t)
+    return float(m.group(0)) if m else None
+
+
 def load_etf_flows(reports_dir: Path, warnings):
     """
     解析本機 reports/*.html（ETF tracker 的產出）→
@@ -408,8 +419,7 @@ def load_etf_flows(reports_dir: Path, warnings):
         return m
 
     def num(x):
-        m = re.search(r"-?\d+(?:\.\d+)?", _strip(x).replace(",", "").replace("+", ""))
-        return float(m.group(0)) if m else None
+        return _signed_num(x)
 
     flows = {}
     files = sorted(p for p in reports_dir.glob("*.html")
@@ -1190,6 +1200,11 @@ def selftest():
             fails.append(name)
 
     flat = {"net": 0.0, "buyers": 0}
+    print("數字解析：")
+    check("一般負號 -5.81", _signed_num("-5.81") == -5.81)
+    check("數學減號 −5.81（U+2212）", _signed_num("\u22125.81") == -5.81)
+    check("全形減號 －1,234.5", _signed_num("\uff0d1,234.5") == -1234.5)
+    check("正號 +10.16", _signed_num("<b>+10.16</b>") == 10.16)
     print("狀態機：")
 
     # 起漲：量爆 + 大漲 + 突破
