@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-14",
+  "written_at": "2026-12-12 20:40（週六晚上手動補產；排程手動觸發推不上 GitHub，改在上層對話產出）",
+  "stance": "開高震盪",
+  "taiex_open_est": {
+    "low": 37380,
+    "mid": 37480,
+    "high": 37580
+  },
+  "taiex_close_scenarios": [
+    {
+      "name": "保守",
+      "prob": 30,
+      "range": [
+        36700,
+        37200
+      ]
+    },
+    {
+      "name": "基準",
+      "prob": 50,
+      "range": [
+        37200,
+        37700
+      ]
+    },
+    {
+      "name": "樂觀",
+      "prob": 20,
+      "range": [
+        37700,
+        38200
+      ]
+    }
+  ],
+  "tsmc_open_est": {
+    "low": 2060,
+    "mid": 2070,
+    "high": 2080
+  },
+  "holdings_est": [
+    {
+      "code": "0050",
+      "prev_close": 86.15,
+      "open_est": [
+        87.6,
+        88.4
+      ],
+      "direction": "強",
+      "reason": "台積電約五成權重"
+    },
+    {
+      "code": "2330",
+      "prev_close": 2010,
+      "open_est": [
+        2060,
+        2080
+      ],
+      "direction": "強",
+      "reason": "ADR +2.1%、溢價 8.8%"
+    },
+    {
+      "code": "00922",
+      "prev_close": 31.25,
+      "open_est": [
+        31.7,
+        32.0
+      ],
+      "direction": "強",
+      "reason": "電子權值反彈"
+    },
+    {
+      "code": "2357",
+      "prev_close": 750,
+      "open_est": [
+        735,
+        745
+      ],
+      "direction": "弱",
+      "reason": "DELL −8.9%"
+    },
+    {
+      "code": "2327",
+      "prev_close": 331,
+      "open_est": [
+        336,
+        341
+      ],
+      "direction": "中性",
+      "reason": "TEL +3.6%"
+    },
+    {
+      "code": "8299",
+      "prev_close": 1540,
+      "open_est": [
+        1580,
+        1600
+      ],
+      "direction": "強",
+      "reason": "美光 +6.6%"
+    },
+    {
+      "code": "2454",
+      "prev_close": 3485,
+      "open_est": [
+        3590,
+        3640
+      ],
+      "direction": "強",
+      "reason": "博通 +8.7%"
+    },
+    {
+      "code": "6488",
+      "prev_close": 505,
+      "open_est": [
+        518,
+        525
+      ],
+      "direction": "強",
+      "reason": "AMAT +4.4%"
+    },
+    {
+      "code": "6231",
+      "prev_close": 167.5,
+      "open_est": [
+        165,
+        170
+      ],
+      "direction": "中性",
+      "reason": "DELL、INTC 互抵"
+    },
+    {
+      "code": "00923",
+      "prev_close": 30.95,
+      "open_est": [
+        31.4,
+        31.7
+      ],
+      "direction": "強",
+      "reason": "電子權值反彈"
+    }
+  ],
+  "holdings_summary": "開盤估組合 +31,314 元（+2.1%），半導體與記憶體領漲，華碩受 Dell 拖累偏弱。",
+  "notes": "採用 12/11 修正一：夜盤 +2.13% ≥ 2%，折數 0.85 → 36,814 × (1+2.13%×0.85) ≈ 37,480。修正二（同業平均跌 ≥5% 用 0.8～1.0 倍）對華碩只部分採用：DELL −8.9% 是 Nscale 個別曝險，HPQ、SMCI 約 −3.4%，再被大盤反彈抵銷，給 −0.7%～−2%。修正三未觸發（VIX −11.4%），保守情境仍給 30%，因外資連六賣。台積電：ADR 換算 2,187，溢價 8.8% 異常大，不全額反映，給 +2.5%～+3.5%。資料缺口：MOPS 持股重訊未查；T86 法人個股資料 HTTP 307 取不到，掃描投信／外資連買天數缺；週一亞股、美股期貨未開，週一 07:15 開盤前更新補。",
+  "actual": null,
+  "hit": null,
+  "next_corrections": null
+}
