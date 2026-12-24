@@ -1,920 +1,920 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "days": 5,
   "top": 150,
   "source": "TWSE MI_INDEX ALLBUT0999＋分產業收盤行情",
   "codes": {
     "2330": {
       "name": "台積電",
-      "turnover": 71002802861.0,
-      "industry": "半導體業"
+      "turnover": 63093944863.0,
+      "industry": "電子工業"
     },
     "2454": {
       "name": "聯發科",
-      "turnover": 35440339943.0,
-      "industry": "半導體業"
+      "turnover": 31511705270.0,
+      "industry": "電子工業"
     },
     "3037": {
       "name": "欣興",
-      "turnover": 21424135277.0,
-      "industry": "電子工業"
-    },
-    "3661": {
-      "name": "世芯-KY",
-      "turnover": 21269643824.0,
-      "industry": "半導體業"
+      "turnover": 21195939711.0,
+      "industry": "電子零組件業"
     },
     "1303": {
       "name": "南亞",
-      "turnover": 18160745692.0,
-      "industry": "塑膠工業"
+      "turnover": 18543670152.0,
+      "industry": null
     },
-    "3443": {
-      "name": "創意",
-      "turnover": 16990166673.0,
-      "industry": "半導體業"
-    },
-    "2408": {
-      "name": "南亞科",
-      "turnover": 16186896100.0,
-      "industry": "半導體業"
+    "3661": {
+      "name": "世芯-KY",
+      "turnover": 17441456258.0,
+      "industry": "電子工業"
     },
     "6285": {
       "name": "啟碁",
-      "turnover": 15493812051.0,
-      "industry": "通信網路業"
+      "turnover": 16606600282.0,
+      "industry": "電子工業"
+    },
+    "2408": {
+      "name": "南亞科",
+      "turnover": 15461023767.0,
+      "industry": "電子工業"
+    },
+    "3443": {
+      "name": "創意",
+      "turnover": 14517485767.0,
+      "industry": "電子工業"
     },
     "2383": {
       "name": "台光電",
-      "turnover": 15106806184.0,
-      "industry": "電子工業"
+      "turnover": 13846289658.0,
+      "industry": "電子零組件業"
     },
     "2891": {
       "name": "中信金",
-      "turnover": 13403543363.0,
-      "industry": "金融保險"
-    },
-    "2308": {
-      "name": "台達電",
-      "turnover": 13050388407.0,
-      "industry": "電子工業"
+      "turnover": 13503830964.0,
+      "industry": null
     },
     "6669": {
       "name": "緯穎",
-      "turnover": 12951149008.0,
-      "industry": "電腦及週邊設備業"
+      "turnover": 12984753584.0,
+      "industry": "電子工業"
     },
-    "2313": {
-      "name": "華通",
-      "turnover": 12149585720.0,
+    "2308": {
+      "name": "台達電",
+      "turnover": 12396482163.0,
+      "industry": "電子零組件業"
+    },
+    "6213": {
+      "name": "聯茂",
+      "turnover": 10963504223.0,
+      "industry": "電子零組件業"
+    },
+    "3189": {
+      "name": "景碩",
+      "turnover": 10859530860.0,
       "industry": "電子工業"
     },
     "2345": {
       "name": "智邦",
-      "turnover": 11968463052.0,
-      "industry": "通信網路業"
+      "turnover": 10727929823.0,
+      "industry": "電子工業"
     },
-    "3189": {
-      "name": "景碩",
-      "turnover": 11254867121.0,
-      "industry": "半導體業"
+    "2313": {
+      "name": "華通",
+      "turnover": 10119169495.0,
+      "industry": "電子零組件業"
     },
     "3711": {
       "name": "日月光投控",
-      "turnover": 10370680419.0,
-      "industry": "半導體業"
-    },
-    "2327": {
-      "name": "國巨*",
-      "turnover": 10359500772.0,
+      "turnover": 9923095579.0,
       "industry": "電子工業"
-    },
-    "6213": {
-      "name": "聯茂",
-      "turnover": 10292026163.0,
-      "industry": "電子工業"
-    },
-    "2368": {
-      "name": "金像電",
-      "turnover": 9687005548.0,
-      "industry": "電子工業"
-    },
-    "2344": {
-      "name": "華邦電",
-      "turnover": 9230590826.0,
-      "industry": "半導體業"
     },
     "2379": {
       "name": "瑞昱",
-      "turnover": 8851692177.0,
-      "industry": "半導體業"
-    },
-    "3653": {
-      "name": "健策",
-      "turnover": 8254009761.0,
-      "industry": "電子工業"
-    },
-    "2303": {
-      "name": "聯電",
-      "turnover": 7966539512.0,
-      "industry": "半導體業"
-    },
-    "3017": {
-      "name": "奇鋐",
-      "turnover": 7773971556.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2464": {
-      "name": "盟立",
-      "turnover": 7732847326.0,
+      "turnover": 9402328588.0,
       "industry": "電子工業"
     },
     "2049": {
       "name": "上銀",
-      "turnover": 7696712572.0,
+      "turnover": 9212660794.0,
       "industry": "電機機械"
     },
-    "2317": {
-      "name": "鴻海",
-      "turnover": 7527962621.0,
-      "industry": "電子工業"
+    "2464": {
+      "name": "盟立",
+      "turnover": 8772234780.0,
+      "industry": "其他電子業"
+    },
+    "2368": {
+      "name": "金像電",
+      "turnover": 8648102771.0,
+      "industry": "電子零組件業"
+    },
+    "2327": {
+      "name": "國巨*",
+      "turnover": 8166655214.0,
+      "industry": "電子零組件業"
     },
     "7765": {
       "name": "中華資安",
-      "turnover": 7320608564.0,
+      "turnover": 7821285941.0,
       "industry": "數位雲端"
     },
-    "2395": {
-      "name": "研華",
-      "turnover": 7317739217.0,
-      "industry": "電腦及週邊設備業"
+    "2344": {
+      "name": "華邦電",
+      "turnover": 7647316433.0,
+      "industry": "電子工業"
+    },
+    "2303": {
+      "name": "聯電",
+      "turnover": 7567270812.0,
+      "industry": "電子工業"
+    },
+    "2317": {
+      "name": "鴻海",
+      "turnover": 7511447125.0,
+      "industry": "其他電子業"
     },
     "2382": {
       "name": "廣達",
-      "turnover": 7102456948.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "4958": {
-      "name": "臻鼎-KY",
-      "turnover": 6973311507.0,
+      "turnover": 7394546455.0,
       "industry": "電子工業"
+    },
+    "3017": {
+      "name": "奇鋐",
+      "turnover": 7295432048.0,
+      "industry": "電子工業"
+    },
+    "2395": {
+      "name": "研華",
+      "turnover": 7094056887.0,
+      "industry": "電子工業"
+    },
+    "3653": {
+      "name": "健策",
+      "turnover": 6877680851.0,
+      "industry": "電子零組件業"
     },
     "1802": {
       "name": "台玻",
-      "turnover": 6433895399.0,
+      "turnover": 6666229378.0,
+      "industry": null
+    },
+    "6446": {
+      "name": "藥華藥",
+      "turnover": 6567564795.0,
+      "industry": null
+    },
+    "2880": {
+      "name": "華南金",
+      "turnover": 6417115505.0,
+      "industry": null
+    },
+    "4958": {
+      "name": "臻鼎-KY",
+      "turnover": 6122274836.0,
+      "industry": "電子零組件業"
+    },
+    "2886": {
+      "name": "兆豐金",
+      "turnover": 6034218455.0,
       "industry": null
     },
     "3008": {
       "name": "大立光",
-      "turnover": 5464686740.0,
-      "industry": "光電業"
-    },
-    "2880": {
-      "name": "華南金",
-      "turnover": 5433238020.0,
-      "industry": "金融保險"
-    },
-    "6446": {
-      "name": "藥華藥",
-      "turnover": 5306718789.0,
-      "industry": "生技醫療業"
-    },
-    "3036": {
-      "name": "文曄",
-      "turnover": 5230167003.0,
+      "turnover": 5367356548.0,
       "industry": "電子工業"
-    },
-    "2886": {
-      "name": "兆豐金",
-      "turnover": 5224829315.0,
-      "industry": "金融保險"
-    },
-    "3231": {
-      "name": "緯創",
-      "turnover": 4884814911.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2449": {
-      "name": "京元電子",
-      "turnover": 4557268795.0,
-      "industry": "半導體業"
     },
     "8996": {
       "name": "高力",
-      "turnover": 4185029987.0,
+      "turnover": 4771535678.0,
+      "industry": "電機機械"
+    },
+    "5388": {
+      "name": "中磊",
+      "turnover": 4735633501.0,
+      "industry": "電子工業"
+    },
+    "3036": {
+      "name": "文曄",
+      "turnover": 4731454207.0,
+      "industry": "電子工業"
+    },
+    "2449": {
+      "name": "京元電子",
+      "turnover": 4469292484.0,
+      "industry": "電子工業"
+    },
+    "8046": {
+      "name": "南電",
+      "turnover": 4105578466.0,
+      "industry": "電子零組件業"
+    },
+    "3231": {
+      "name": "緯創",
+      "turnover": 4093866612.0,
+      "industry": "電子工業"
+    },
+    "3665": {
+      "name": "貿聯-KY",
+      "turnover": 3772775631.0,
+      "industry": "其他電子業"
+    },
+    "7750": {
+      "name": "新代",
+      "turnover": 3765317876.0,
       "industry": "電機機械"
     },
     "3715": {
       "name": "定穎投控",
-      "turnover": 4053822059.0,
-      "industry": "電子工業"
-    },
-    "7750": {
-      "name": "新代",
-      "turnover": 3908195533.0,
-      "industry": "電機機械"
-    },
-    "3665": {
-      "name": "貿聯-KY",
-      "turnover": 3901916391.0,
-      "industry": "電子工業"
-    },
-    "2492": {
-      "name": "華新科",
-      "turnover": 3771617657.0,
-      "industry": "電子工業"
-    },
-    "3026": {
-      "name": "禾伸堂",
-      "turnover": 3693438663.0,
-      "industry": "電子工業"
-    },
-    "2376": {
-      "name": "技嘉",
-      "turnover": 3665083789.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2059": {
-      "name": "川湖",
-      "turnover": 3651195462.0,
-      "industry": "電子工業"
-    },
-    "4916": {
-      "name": "事欣科",
-      "turnover": 3619574158.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2360": {
-      "name": "致茂",
-      "turnover": 3595392546.0,
-      "industry": "電子工業"
-    },
-    "2881": {
-      "name": "富邦金",
-      "turnover": 3541615666.0,
-      "industry": "金融保險"
-    },
-    "6526": {
-      "name": "達發",
-      "turnover": 3443647147.0,
-      "industry": "半導體業"
-    },
-    "2471": {
-      "name": "資通",
-      "turnover": 3267091256.0,
-      "industry": "資訊服務業"
-    },
-    "5388": {
-      "name": "中磊",
-      "turnover": 3199682927.0,
-      "industry": "通信網路業"
+      "turnover": 3745819176.0,
+      "industry": "電子零組件業"
     },
     "2301": {
       "name": "光寶科",
-      "turnover": 3184711337.0,
-      "industry": "電腦及週邊設備業"
+      "turnover": 3465482343.0,
+      "industry": "電子工業"
     },
     "4576": {
       "name": "大銀微系統",
-      "turnover": 3095258667.0,
+      "turnover": 3444312948.0,
       "industry": "電機機械"
     },
-    "7769": {
-      "name": "鴻勁",
-      "turnover": 3057962331.0,
-      "industry": "半導體業"
+    "2881": {
+      "name": "富邦金",
+      "turnover": 3439143003.0,
+      "industry": null
     },
-    "6770": {
-      "name": "力積電",
-      "turnover": 3054617761.0,
-      "industry": "半導體業"
+    "6526": {
+      "name": "達發",
+      "turnover": 3439111573.0,
+      "industry": "電子工業"
     },
-    "3029": {
-      "name": "零壹",
-      "turnover": 3037003039.0,
-      "industry": "資訊服務業"
+    "2360": {
+      "name": "致茂",
+      "turnover": 3432028781.0,
+      "industry": "其他電子業"
     },
-    "1301": {
-      "name": "台塑",
-      "turnover": 3024580792.0,
-      "industry": "塑膠工業"
+    "2376": {
+      "name": "技嘉",
+      "turnover": 3351196825.0,
+      "industry": "電子工業"
     },
-    "2468": {
-      "name": "華經",
-      "turnover": 2907710240.0,
-      "industry": "資訊服務業"
+    "2059": {
+      "name": "川湖",
+      "turnover": 3321554559.0,
+      "industry": "電子零組件業"
     },
-    "3702": {
-      "name": "大聯大",
-      "turnover": 2824451464.0,
+    "3026": {
+      "name": "禾伸堂",
+      "turnover": 3299936724.0,
+      "industry": "電子零組件業"
+    },
+    "2492": {
+      "name": "華新科",
+      "turnover": 3241643216.0,
+      "industry": "電子零組件業"
+    },
+    "4916": {
+      "name": "事欣科",
+      "turnover": 3213883302.0,
       "industry": "電子工業"
     },
     "2451": {
       "name": "創見",
-      "turnover": 2734711279.0,
-      "industry": "半導體業"
-    },
-    "2455": {
-      "name": "全新",
-      "turnover": 2707017588.0,
-      "industry": "通信網路業"
-    },
-    "2357": {
-      "name": "華碩",
-      "turnover": 2662437303.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2882": {
-      "name": "國泰金",
-      "turnover": 2638900059.0,
-      "industry": "金融保險"
-    },
-    "8046": {
-      "name": "南電",
-      "turnover": 2600539190.0,
+      "turnover": 3127735452.0,
       "industry": "電子工業"
     },
-    "3167": {
-      "name": "大量",
-      "turnover": 2588207486.0,
-      "industry": "電機機械"
+    "3702": {
+      "name": "大聯大",
+      "turnover": 3053141357.0,
+      "industry": "電子工業"
     },
     "6505": {
       "name": "台塑化",
-      "turnover": 2583146093.0,
-      "industry": "油電燃氣業"
+      "turnover": 2957648918.0,
+      "industry": null
     },
-    "2355": {
-      "name": "敬鵬",
-      "turnover": 2566145338.0,
-      "industry": "電子工業"
-    },
-    "2618": {
-      "name": "長榮航",
-      "turnover": 2474083586.0,
-      "industry": "航運業"
+    "1301": {
+      "name": "台塑",
+      "turnover": 2833952497.0,
+      "industry": null
     },
     "4919": {
       "name": "新唐",
-      "turnover": 2467538752.0,
-      "industry": "半導體業"
+      "turnover": 2825160473.0,
+      "industry": "電子工業"
+    },
+    "3029": {
+      "name": "零壹",
+      "turnover": 2788289723.0,
+      "industry": "電子工業"
+    },
+    "6770": {
+      "name": "力積電",
+      "turnover": 2756657929.0,
+      "industry": "電子工業"
+    },
+    "2357": {
+      "name": "華碩",
+      "turnover": 2611833882.0,
+      "industry": "電子工業"
+    },
+    "3596": {
+      "name": "智易",
+      "turnover": 2598820799.0,
+      "industry": "電子工業"
     },
     "3406": {
       "name": "玉晶光",
-      "turnover": 2399609952.0,
-      "industry": "光電業"
+      "turnover": 2580537060.0,
+      "industry": "電子工業"
+    },
+    "2882": {
+      "name": "國泰金",
+      "turnover": 2566828647.0,
+      "industry": null
+    },
+    "2455": {
+      "name": "全新",
+      "turnover": 2562402553.0,
+      "industry": "電子工業"
+    },
+    "2471": {
+      "name": "資通",
+      "turnover": 2510756153.0,
+      "industry": "電子工業"
     },
     "2359": {
       "name": "所羅門",
-      "turnover": 2397913104.0,
+      "turnover": 2485042657.0,
+      "industry": "其他電子業"
+    },
+    "2618": {
+      "name": "長榮航",
+      "turnover": 2469118321.0,
+      "industry": "航運業"
+    },
+    "3704": {
+      "name": "合勤控",
+      "turnover": 2436592551.0,
+      "industry": "電子工業"
+    },
+    "2887": {
+      "name": "台新新光金",
+      "turnover": 2374421059.0,
+      "industry": null
+    },
+    "2890": {
+      "name": "永豐金",
+      "turnover": 2349028157.0,
+      "industry": null
+    },
+    "3167": {
+      "name": "大量",
+      "turnover": 2333916047.0,
+      "industry": "電機機械"
+    },
+    "2468": {
+      "name": "華經",
+      "turnover": 2291011152.0,
+      "industry": "電子工業"
+    },
+    "7769": {
+      "name": "鴻勁",
+      "turnover": 2247240313.0,
+      "industry": "電子工業"
+    },
+    "6442": {
+      "name": "光聖",
+      "turnover": 2187827328.0,
       "industry": "電子工業"
     },
     "3481": {
       "name": "群創",
-      "turnover": 2393488120.0,
-      "industry": "光電業"
+      "turnover": 2145405143.0,
+      "industry": "電子工業"
     },
-    "6442": {
-      "name": "光聖",
-      "turnover": 2343366656.0,
-      "industry": "通信網路業"
+    "2355": {
+      "name": "敬鵬",
+      "turnover": 2089556669.0,
+      "industry": "電子零組件業"
     },
-    "2887": {
-      "name": "台新新光金",
-      "turnover": 2280485700.0,
-      "industry": "金融保險"
-    },
-    "3704": {
-      "name": "合勤控",
-      "turnover": 2264639454.0,
-      "industry": "通信網路業"
-    },
-    "2890": {
-      "name": "永豐金",
-      "turnover": 2262406514.0,
-      "industry": "金融保險"
-    },
-    "2409": {
-      "name": "友達",
-      "turnover": 2193776773.0,
-      "industry": "光電業"
-    },
-    "6805": {
-      "name": "富世達",
-      "turnover": 2095111012.0,
+    "5269": {
+      "name": "祥碩",
+      "turnover": 2085486458.0,
       "industry": "電子工業"
     },
     "3533": {
       "name": "嘉澤",
-      "turnover": 2068664931.0,
-      "industry": "電子工業"
+      "turnover": 2038965758.0,
+      "industry": "電子零組件業"
     },
     "2603": {
       "name": "長榮",
-      "turnover": 2027508852.0,
+      "turnover": 1984197740.0,
       "industry": "航運業"
     },
-    "3035": {
-      "name": "智原",
-      "turnover": 1998931489.0,
-      "industry": "半導體業"
-    },
-    "3596": {
-      "name": "智易",
-      "turnover": 1968051946.0,
-      "industry": "通信網路業"
-    },
-    "6672": {
-      "name": "騰輝電子-KY",
-      "turnover": 1963470148.0,
-      "industry": "電子工業"
-    },
-    "2412": {
-      "name": "中華電",
-      "turnover": 1962675595.0,
-      "industry": "通信網路業"
-    },
-    "1519": {
-      "name": "華城",
-      "turnover": 1930851281.0,
-      "industry": "電機機械"
-    },
-    "5269": {
-      "name": "祥碩",
-      "turnover": 1874989516.0,
-      "industry": "半導體業"
-    },
-    "6515": {
-      "name": "穎崴",
-      "turnover": 1771583584.0,
-      "industry": "半導體業"
-    },
-    "2337": {
-      "name": "旺宏",
-      "turnover": 1761154300.0,
-      "industry": "半導體業"
-    },
-    "2884": {
-      "name": "玉山金",
-      "turnover": 1736497547.0,
-      "industry": "金融保險"
+    "6805": {
+      "name": "富世達",
+      "turnover": 1949465450.0,
+      "industry": "電子零組件業"
     },
     "6416": {
       "name": "瑞祺電通",
-      "turnover": 1672408107.0,
-      "industry": "通信網路業"
+      "turnover": 1928785218.0,
+      "industry": "電子工業"
     },
-    "3044": {
-      "name": "健鼎",
-      "turnover": 1665562035.0,
+    "2409": {
+      "name": "友達",
+      "turnover": 1926362131.0,
+      "industry": "電子工業"
+    },
+    "2884": {
+      "name": "玉山金",
+      "turnover": 1870394167.0,
+      "industry": null
+    },
+    "1519": {
+      "name": "華城",
+      "turnover": 1852426713.0,
+      "industry": "電機機械"
+    },
+    "2412": {
+      "name": "中華電",
+      "turnover": 1772393574.0,
+      "industry": "電子工業"
+    },
+    "6515": {
+      "name": "穎崴",
+      "turnover": 1769384235.0,
+      "industry": "電子工業"
+    },
+    "3706": {
+      "name": "神達",
+      "turnover": 1694556623.0,
+      "industry": "電子工業"
+    },
+    "3035": {
+      "name": "智原",
+      "turnover": 1639361733.0,
+      "industry": "電子工業"
+    },
+    "2337": {
+      "name": "旺宏",
+      "turnover": 1577765341.0,
+      "industry": "電子工業"
+    },
+    "6672": {
+      "name": "騰輝電子-KY",
+      "turnover": 1558903941.0,
+      "industry": "電子零組件業"
+    },
+    "3450": {
+      "name": "聯鈞",
+      "turnover": 1548749963.0,
       "industry": "電子工業"
     },
     "2374": {
       "name": "佳能",
-      "turnover": 1591748576.0,
-      "industry": "光電業"
+      "turnover": 1509844013.0,
+      "industry": "電子工業"
     },
-    "3706": {
-      "name": "神達",
-      "turnover": 1572864306.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "3450": {
-      "name": "聯鈞",
-      "turnover": 1539413088.0,
-      "industry": "半導體業"
+    "3044": {
+      "name": "健鼎",
+      "turnover": 1436796118.0,
+      "industry": "電子零組件業"
     },
     "3045": {
       "name": "台灣大",
-      "turnover": 1510040709.0,
-      "industry": "通信網路業"
-    },
-    "8021": {
-      "name": "尖點",
-      "turnover": 1436735267.0,
+      "turnover": 1432116898.0,
       "industry": "電子工業"
-    },
-    "6614": {
-      "name": "資拓宏宇",
-      "turnover": 1381590621.0,
-      "industry": "數位雲端"
-    },
-    "2883": {
-      "name": "凱基金",
-      "turnover": 1366673477.0,
-      "industry": "金融保險"
-    },
-    "2615": {
-      "name": "萬海",
-      "turnover": 1365500702.0,
-      "industry": "航運業"
-    },
-    "3006": {
-      "name": "晶豪科",
-      "turnover": 1312902081.0,
-      "industry": "半導體業"
-    },
-    "2885": {
-      "name": "元大金",
-      "turnover": 1280196817.0,
-      "industry": "金融保險"
-    },
-    "8033": {
-      "name": "雷虎",
-      "turnover": 1271969197.0,
-      "industry": "其他"
     },
     "2316": {
       "name": "楠梓電",
-      "turnover": 1172073821.0,
-      "industry": "電子工業"
+      "turnover": 1313511431.0,
+      "industry": "電子零組件業"
     },
-    "6271": {
-      "name": "同欣電",
-      "turnover": 1136471356.0,
-      "industry": "半導體業"
+    "8021": {
+      "name": "尖點",
+      "turnover": 1295142753.0,
+      "industry": "其他電子業"
     },
-    "2466": {
-      "name": "冠西電",
-      "turnover": 1081404325.0,
-      "industry": "光電業"
+    "2883": {
+      "name": "凱基金",
+      "turnover": 1255642158.0,
+      "industry": null
+    },
+    "8033": {
+      "name": "雷虎",
+      "turnover": 1228505380.0,
+      "industry": null
     },
     "4540": {
       "name": "全球傳動",
-      "turnover": 1062105310.0,
+      "turnover": 1216638954.0,
       "industry": "電機機械"
-    },
-    "6166": {
-      "name": "凌華",
-      "turnover": 1053434743.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "1560": {
-      "name": "中砂",
-      "turnover": 1031939873.0,
-      "industry": "電機機械"
-    },
-    "3034": {
-      "name": "聯詠",
-      "turnover": 1004330451.0,
-      "industry": "半導體業"
-    },
-    "1590": {
-      "name": "亞德客-KY",
-      "turnover": 1001865904.0,
-      "industry": "電機機械"
-    },
-    "6278": {
-      "name": "台表科",
-      "turnover": 949718897.0,
-      "industry": "光電業"
-    },
-    "2465": {
-      "name": "麗臺",
-      "turnover": 949652466.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2548": {
-      "name": "華固",
-      "turnover": 943996037.0,
-      "industry": "建材營造"
     },
     "2105": {
       "name": "正新",
-      "turnover": 936885470.0,
+      "turnover": 1205449794.0,
       "industry": "橡膠工業"
     },
-    "6239": {
-      "name": "力成",
-      "turnover": 934492153.0,
-      "industry": "半導體業"
-    },
-    "6531": {
-      "name": "愛普*",
-      "turnover": 918773218.0,
-      "industry": "半導體業"
-    },
-    "6415": {
-      "name": "矽力*-KY",
-      "turnover": 891647678.0,
-      "industry": "半導體業"
-    },
-    "2892": {
-      "name": "第一金",
-      "turnover": 888700039.0,
-      "industry": "金融保險"
-    },
-    "1216": {
-      "name": "統一",
-      "turnover": 879074961.0,
-      "industry": "食品工業"
-    },
-    "6414": {
-      "name": "樺漢",
-      "turnover": 862945227.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2404": {
-      "name": "漢唐",
-      "turnover": 846415575.0,
-      "industry": "電子工業"
-    },
-    "1326": {
-      "name": "台化",
-      "turnover": 835754271.0,
-      "industry": "塑膠工業"
-    },
-    "6919": {
-      "name": "康霈*",
-      "turnover": 828958461.0,
-      "industry": "生技醫療業"
-    },
-    "3005": {
-      "name": "神基",
-      "turnover": 824831611.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "2535": {
-      "name": "達欣工",
-      "turnover": 813003707.0,
-      "industry": "建材營造"
-    },
-    "2609": {
-      "name": "陽明",
-      "turnover": 797521480.0,
+    "2615": {
+      "name": "萬海",
+      "turnover": 1186773420.0,
       "industry": "航運業"
     },
-    "3605": {
-      "name": "宏致",
-      "turnover": 778664500.0,
+    "2885": {
+      "name": "元大金",
+      "turnover": 1177234746.0,
+      "industry": null
+    },
+    "6271": {
+      "name": "同欣電",
+      "turnover": 1120887603.0,
+      "industry": "電子工業"
+    },
+    "3006": {
+      "name": "晶豪科",
+      "turnover": 1106455051.0,
       "industry": "電子工業"
     },
     "3023": {
       "name": "信邦",
-      "turnover": 778560818.0,
+      "turnover": 1084409428.0,
+      "industry": "電子零組件業"
+    },
+    "6166": {
+      "name": "凌華",
+      "turnover": 1070681859.0,
       "industry": "電子工業"
     },
-    "6139": {
-      "name": "亞翔",
-      "turnover": 772938466.0,
-      "industry": "電子工業"
-    },
-    "2485": {
-      "name": "兆赫",
-      "turnover": 767995387.0,
-      "industry": "通信網路業"
-    },
-    "2634": {
-      "name": "漢翔",
-      "turnover": 755304040.0,
-      "industry": "航運業"
-    },
-    "4906": {
-      "name": "正文",
-      "turnover": 753231988.0,
-      "industry": "通信網路業"
-    },
-    "4904": {
-      "name": "遠傳",
-      "turnover": 752172631.0,
-      "industry": "通信網路業"
-    },
-    "8926": {
-      "name": "台汽電",
-      "turnover": 751814155.0,
-      "industry": "油電燃氣業"
-    },
-    "1795": {
-      "name": "美時",
-      "turnover": 725534813.0,
-      "industry": "生技醫療業"
-    },
-    "2324": {
-      "name": "仁寶",
-      "turnover": 710959585.0,
-      "industry": "電腦及週邊設備業"
-    },
-    "8039": {
-      "name": "台虹",
-      "turnover": 709088648.0,
+    "2466": {
+      "name": "冠西電",
+      "turnover": 1041661761.0,
       "industry": "電子工業"
     },
     "6214": {
       "name": "精誠",
-      "turnover": 692253390.0,
-      "industry": "資訊服務業"
+      "turnover": 1031135558.0,
+      "industry": "電子工業"
     },
-    "2645": {
-      "name": "長榮航太",
-      "turnover": 674911447.0,
-      "industry": "航運業"
+    "2465": {
+      "name": "麗臺",
+      "turnover": 1009483712.0,
+      "industry": "電子工業"
     },
-    "3532": {
-      "name": "台勝科",
-      "turnover": 674367910.0,
-      "industry": "半導體業"
+    "2548": {
+      "name": "華固",
+      "turnover": 1006389456.0,
+      "industry": null
     },
-    "1597": {
-      "name": "直得",
-      "turnover": 668795962.0,
+    "3034": {
+      "name": "聯詠",
+      "turnover": 965349163.0,
+      "industry": "電子工業"
+    },
+    "1590": {
+      "name": "亞德客-KY",
+      "turnover": 920373676.0,
       "industry": "電機機械"
     },
-    "1477": {
-      "name": "聚陽",
-      "turnover": 658355551.0,
-      "industry": "紡織纖維"
+    "6414": {
+      "name": "樺漢",
+      "turnover": 916484404.0,
+      "industry": "電子工業"
+    },
+    "6614": {
+      "name": "資拓宏宇",
+      "turnover": 910115490.0,
+      "industry": "數位雲端"
+    },
+    "2485": {
+      "name": "兆赫",
+      "turnover": 884863708.0,
+      "industry": "電子工業"
+    },
+    "1560": {
+      "name": "中砂",
+      "turnover": 882507812.0,
+      "industry": "電機機械"
+    },
+    "6239": {
+      "name": "力成",
+      "turnover": 881038089.0,
+      "industry": "電子工業"
+    },
+    "1326": {
+      "name": "台化",
+      "turnover": 872038618.0,
+      "industry": null
+    },
+    "3605": {
+      "name": "宏致",
+      "turnover": 870361316.0,
+      "industry": "電子零組件業"
+    },
+    "6278": {
+      "name": "台表科",
+      "turnover": 862573621.0,
+      "industry": "電子工業"
+    },
+    "1216": {
+      "name": "統一",
+      "turnover": 854693547.0,
+      "industry": null
+    },
+    "2892": {
+      "name": "第一金",
+      "turnover": 848009143.0,
+      "industry": null
+    },
+    "6415": {
+      "name": "矽力*-KY",
+      "turnover": 847642338.0,
+      "industry": "電子工業"
+    },
+    "6531": {
+      "name": "愛普*",
+      "turnover": 841461374.0,
+      "industry": "電子工業"
+    },
+    "2404": {
+      "name": "漢唐",
+      "turnover": 835703244.0,
+      "industry": "其他電子業"
+    },
+    "2535": {
+      "name": "達欣工",
+      "turnover": 816234919.0,
+      "industry": null
+    },
+    "3005": {
+      "name": "神基",
+      "turnover": 815872876.0,
+      "industry": "電子工業"
+    },
+    "4906": {
+      "name": "正文",
+      "turnover": 806629756.0,
+      "industry": "電子工業"
+    },
+    "6919": {
+      "name": "康霈*",
+      "turnover": 778674797.0,
+      "industry": null
+    },
+    "2634": {
+      "name": "漢翔",
+      "turnover": 771616454.0,
+      "industry": "航運業"
     },
     "4583": {
       "name": "台灣精銳",
-      "turnover": 653582429.0,
+      "turnover": 760735609.0,
       "industry": "電機機械"
     },
-    "7610": {
-      "name": "聯友金屬-創",
-      "turnover": 643258808.0,
+    "6139": {
+      "name": "亞翔",
+      "turnover": 759996511.0,
+      "industry": "其他電子業"
+    },
+    "4904": {
+      "name": "遠傳",
+      "turnover": 746558317.0,
+      "industry": "電子工業"
+    },
+    "2645": {
+      "name": "長榮航太",
+      "turnover": 735146503.0,
+      "industry": "航運業"
+    },
+    "1597": {
+      "name": "直得",
+      "turnover": 722976850.0,
+      "industry": "電機機械"
+    },
+    "6472": {
+      "name": "保瑞",
+      "turnover": 716593440.0,
       "industry": null
+    },
+    "2324": {
+      "name": "仁寶",
+      "turnover": 699374707.0,
+      "industry": "電子工業"
+    },
+    "2609": {
+      "name": "陽明",
+      "turnover": 698905927.0,
+      "industry": "航運業"
     },
     "1402": {
       "name": "遠東新",
-      "turnover": 636590668.0,
+      "turnover": 690739841.0,
       "industry": "紡織纖維"
+    },
+    "8926": {
+      "name": "台汽電",
+      "turnover": 688617866.0,
+      "industry": null
     },
     "6533": {
       "name": "晶心科",
-      "turnover": 629453624.0,
-      "industry": "半導體業"
+      "turnover": 681282789.0,
+      "industry": "電子工業"
     },
-    "2027": {
-      "name": "大成鋼",
-      "turnover": 628776694.0,
+    "3532": {
+      "name": "台勝科",
+      "turnover": 639461974.0,
+      "industry": "電子工業"
+    },
+    "6426": {
+      "name": "統新",
+      "turnover": 613076018.0,
+      "industry": "電子工業"
+    },
+    "7610": {
+      "name": "聯友金屬-創",
+      "turnover": 603433948.0,
       "industry": null
     },
-    "5871": {
-      "name": "中租-KY",
-      "turnover": 606750452.0,
-      "industry": "其他"
+    "8039": {
+      "name": "台虹",
+      "turnover": 602999280.0,
+      "industry": "電子零組件業"
+    },
+    "2474": {
+      "name": "可成",
+      "turnover": 600968239.0,
+      "industry": "其他電子業"
+    },
+    "4571": {
+      "name": "鈞興-KY",
+      "turnover": 577698482.0,
+      "industry": "電機機械"
     }
   },
   "directory": {
     "1101": {
       "name": "台泥",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1102": {
       "name": "亞泥",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1103": {
       "name": "嘉泥",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1104": {
       "name": "環泥",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1108": {
       "name": "幸福",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1109": {
       "name": "信大",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1110": {
       "name": "東泥",
-      "industry": "水泥工業"
+      "industry": null
     },
     "1201": {
       "name": "味全",
-      "industry": "食品工業"
+      "industry": null
     },
     "1203": {
       "name": "味王",
-      "industry": "食品工業"
+      "industry": null
     },
     "1210": {
       "name": "大成",
-      "industry": "食品工業"
+      "industry": null
     },
     "1213": {
       "name": "大飲",
-      "industry": "食品工業"
+      "industry": null
     },
     "1215": {
       "name": "卜蜂",
-      "industry": "食品工業"
+      "industry": null
     },
     "1216": {
       "name": "統一",
-      "industry": "食品工業"
+      "industry": null
     },
     "1217": {
       "name": "愛之味",
-      "industry": "食品工業"
+      "industry": null
     },
     "1218": {
       "name": "泰山",
-      "industry": "食品工業"
+      "industry": null
     },
     "1219": {
       "name": "福壽",
-      "industry": "食品工業"
+      "industry": null
     },
     "1220": {
       "name": "台榮",
-      "industry": "食品工業"
+      "industry": null
     },
     "1225": {
       "name": "福懋油",
-      "industry": "食品工業"
+      "industry": null
     },
     "1227": {
       "name": "佳格",
-      "industry": "食品工業"
+      "industry": null
     },
     "1229": {
       "name": "聯華",
-      "industry": "食品工業"
+      "industry": null
     },
     "1231": {
       "name": "聯華食",
-      "industry": "食品工業"
+      "industry": null
     },
     "1232": {
       "name": "大統益",
-      "industry": "食品工業"
+      "industry": null
     },
     "1233": {
       "name": "天仁",
-      "industry": "食品工業"
+      "industry": null
     },
     "1234": {
       "name": "黑松",
-      "industry": "食品工業"
+      "industry": null
     },
     "1235": {
       "name": "興泰",
-      "industry": "食品工業"
+      "industry": null
     },
     "1236": {
       "name": "宏亞",
-      "industry": "食品工業"
+      "industry": null
     },
     "1256": {
       "name": "鮮活果汁-KY",
-      "industry": "食品工業"
+      "industry": null
     },
     "1301": {
       "name": "台塑",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1303": {
       "name": "南亞",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1304": {
       "name": "台聚",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1305": {
       "name": "華夏",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1307": {
       "name": "三芳",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1308": {
       "name": "亞聚",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1309": {
       "name": "台達化",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1310": {
       "name": "台苯",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1312": {
       "name": "國喬",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1313": {
       "name": "聯成",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1314": {
       "name": "中石化",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1315": {
       "name": "達新",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1316": {
       "name": "上曜",
-      "industry": "建材營造"
+      "industry": null
     },
     "1319": {
       "name": "東陽",
@@ -922,27 +922,27 @@
     },
     "1321": {
       "name": "大洋",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1323": {
       "name": "永裕",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1324": {
       "name": "地球",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1325": {
       "name": "恆大",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1326": {
       "name": "台化",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1337": {
       "name": "再生-KY",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1338": {
       "name": "廣華-KY",
@@ -954,15 +954,15 @@
     },
     "1340": {
       "name": "勝悅-KY",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1341": {
       "name": "富林-KY",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "1342": {
       "name": "八貫",
-      "industry": "其他"
+      "industry": null
     },
     "1402": {
       "name": "遠東新",
@@ -986,7 +986,7 @@
     },
     "1416": {
       "name": "廣豐",
-      "industry": "其他"
+      "industry": null
     },
     "1417": {
       "name": "嘉裕",
@@ -1006,7 +1006,7 @@
     },
     "1432": {
       "name": "大魯閣",
-      "industry": "運動休閒"
+      "industry": null
     },
     "1434": {
       "name": "福懋",
@@ -1014,23 +1014,23 @@
     },
     "1435": {
       "name": "中福",
-      "industry": "其他"
+      "industry": null
     },
     "1436": {
       "name": "華友聯",
-      "industry": "建材營造"
+      "industry": null
     },
     "1437": {
       "name": "勤益控",
-      "industry": "其他"
+      "industry": null
     },
     "1438": {
       "name": "三地開發",
-      "industry": "建材營造"
+      "industry": null
     },
     "1439": {
       "name": "雋揚",
-      "industry": "建材營造"
+      "industry": null
     },
     "1440": {
       "name": "南紡",
@@ -1042,11 +1042,11 @@
     },
     "1442": {
       "name": "名軒",
-      "industry": "建材營造"
+      "industry": null
     },
     "1443": {
       "name": "立益物流",
-      "industry": "其他"
+      "industry": null
     },
     "1444": {
       "name": "力麗",
@@ -1078,7 +1078,7 @@
     },
     "1453": {
       "name": "大將",
-      "industry": "建材營造"
+      "industry": null
     },
     "1454": {
       "name": "台富",
@@ -1090,7 +1090,7 @@
     },
     "1456": {
       "name": "怡華",
-      "industry": "建材營造"
+      "industry": null
     },
     "1457": {
       "name": "宜進",
@@ -1134,11 +1134,11 @@
     },
     "1471": {
       "name": "首利",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "1472": {
       "name": "三洋實業",
-      "industry": "建材營造"
+      "industry": null
     },
     "1473": {
       "name": "台南",
@@ -1190,7 +1190,7 @@
     },
     "1516": {
       "name": "川飛",
-      "industry": "其他"
+      "industry": null
     },
     "1517": {
       "name": "利奇",
@@ -1294,7 +1294,7 @@
     },
     "1582": {
       "name": "信錦",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "1583": {
       "name": "程泰",
@@ -1314,203 +1314,203 @@
     },
     "1598": {
       "name": "岱宇",
-      "industry": "運動休閒"
+      "industry": null
     },
     "1603": {
       "name": "華電",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1604": {
       "name": "聲寶",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1605": {
       "name": "華新",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1608": {
       "name": "華榮",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1609": {
       "name": "大亞",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1611": {
       "name": "中電",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1612": {
       "name": "宏泰",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1614": {
       "name": "三洋電",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1615": {
       "name": "大山",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1616": {
       "name": "億泰",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1617": {
       "name": "榮星",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1618": {
       "name": "合機",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1623": {
       "name": "大東電",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1626": {
       "name": "艾美特-KY",
-      "industry": "電器電纜"
+      "industry": null
     },
     "1702": {
       "name": "南僑",
-      "industry": "食品工業"
+      "industry": null
     },
     "1707": {
       "name": "葡萄王",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1708": {
       "name": "東鹼",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1709": {
       "name": "和益",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1710": {
       "name": "東聯",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1711": {
       "name": "永光",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1712": {
       "name": "興農",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1713": {
       "name": "國化",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1714": {
       "name": "和桐",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1717": {
       "name": "長興",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1718": {
       "name": "中纖",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1720": {
       "name": "生達",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1721": {
       "name": "國慶科技",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1722": {
       "name": "台肥",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1723": {
       "name": "中碳",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1725": {
       "name": "元禎",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1726": {
       "name": "永記",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1727": {
       "name": "中華化",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1730": {
       "name": "花仙子",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1731": {
       "name": "美吾華",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1732": {
       "name": "毛寶",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1733": {
       "name": "五鼎",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1734": {
       "name": "杏輝",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1735": {
       "name": "日勝化",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1736": {
       "name": "喬山",
-      "industry": "運動休閒"
+      "industry": null
     },
     "1737": {
       "name": "臺鹽",
-      "industry": "食品工業"
+      "industry": null
     },
     "1752": {
       "name": "南光",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1760": {
       "name": "寶齡富錦",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1762": {
       "name": "中化生",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1773": {
       "name": "勝一",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1776": {
       "name": "展宇",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "1783": {
       "name": "和康生",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1786": {
       "name": "科妍",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1789": {
       "name": "神隆",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1795": {
       "name": "美時",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "1802": {
       "name": "台玻",
@@ -1518,7 +1518,7 @@
     },
     "1805": {
       "name": "寶徠",
-      "industry": "建材營造"
+      "industry": null
     },
     "1806": {
       "name": "冠軍",
@@ -1526,7 +1526,7 @@
     },
     "1808": {
       "name": "潤隆",
-      "industry": "建材營造"
+      "industry": null
     },
     "1809": {
       "name": "中釉",
@@ -1566,103 +1566,103 @@
     },
     "2002": {
       "name": "中鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2006": {
       "name": "東和鋼鐵",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2007": {
       "name": "燁興",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2008": {
       "name": "高興昌",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2009": {
       "name": "第一銅",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2010": {
       "name": "春源",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2012": {
       "name": "春雨",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2013": {
       "name": "中鋼構",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2014": {
       "name": "中鴻",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2015": {
       "name": "豐興",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2017": {
       "name": "官田鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2020": {
       "name": "美亞",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2022": {
       "name": "聚亨",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2023": {
       "name": "燁輝",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2024": {
       "name": "志聯",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2025": {
       "name": "千興",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2027": {
       "name": "大成鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2028": {
       "name": "威致",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2029": {
       "name": "盛餘",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2030": {
       "name": "彰源",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2031": {
       "name": "新光鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2032": {
       "name": "新鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2033": {
       "name": "佳大",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2034": {
       "name": "允強",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2038": {
       "name": "海光",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2049": {
       "name": "上銀",
@@ -1670,15 +1670,15 @@
     },
     "2059": {
       "name": "川湖",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2062": {
       "name": "橋椿",
-      "industry": "居家生活"
+      "industry": null
     },
     "2069": {
       "name": "運錩",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2072": {
       "name": "世紀能源",
@@ -1750,7 +1750,7 @@
     },
     "2211": {
       "name": "長榮鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "2227": {
       "name": "裕日車",
@@ -1810,31 +1810,31 @@
     },
     "2301": {
       "name": "光寶科",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2302": {
       "name": "麗正",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2303": {
       "name": "聯電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2305": {
       "name": "全友",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2308": {
       "name": "台達電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2312": {
       "name": "金寶",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2313": {
       "name": "華通",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2314": {
       "name": "台揚",
@@ -1842,71 +1842,71 @@
     },
     "2316": {
       "name": "楠梓電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2317": {
       "name": "鴻海",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2321": {
       "name": "東訊",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2323": {
       "name": "中環",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2324": {
       "name": "仁寶",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2327": {
       "name": "國巨*",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2328": {
       "name": "廣宇",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2329": {
       "name": "華泰",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2330": {
       "name": "台積電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2331": {
       "name": "精英",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2332": {
       "name": "友訊",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2337": {
       "name": "旺宏",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2338": {
       "name": "光罩",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2340": {
       "name": "台亞",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2342": {
       "name": "茂矽",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2344": {
       "name": "華邦電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2345": {
       "name": "智邦",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2347": {
       "name": "聯強",
@@ -1914,75 +1914,75 @@
     },
     "2348": {
       "name": "海悅",
-      "industry": "其他"
+      "industry": null
     },
     "2349": {
       "name": "錸德",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2351": {
       "name": "順德",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2352": {
       "name": "佳世達",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2353": {
       "name": "宏碁",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2354": {
       "name": "鴻準",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2355": {
       "name": "敬鵬",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2356": {
       "name": "英業達",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2357": {
       "name": "華碩",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2359": {
       "name": "所羅門",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2360": {
       "name": "致茂",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2362": {
       "name": "藍天",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2363": {
       "name": "矽統",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2364": {
       "name": "倫飛",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2365": {
       "name": "昆盈",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2367": {
       "name": "燿華",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2368": {
       "name": "金像電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2369": {
       "name": "菱生",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2371": {
       "name": "大同",
@@ -1990,111 +1990,111 @@
     },
     "2373": {
       "name": "震旦行",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2374": {
       "name": "佳能",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2375": {
       "name": "凱美",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2376": {
       "name": "技嘉",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2377": {
       "name": "微星",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2379": {
       "name": "瑞昱",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2380": {
       "name": "虹光",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2382": {
       "name": "廣達",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2383": {
       "name": "台光電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2385": {
       "name": "群光",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2387": {
       "name": "精元",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2388": {
       "name": "威盛",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2390": {
       "name": "云辰",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2392": {
       "name": "正崴",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2393": {
       "name": "億光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2395": {
       "name": "研華",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2397": {
       "name": "友通",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2399": {
       "name": "映泰",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2401": {
       "name": "凌陽",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2402": {
       "name": "毅嘉",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2404": {
       "name": "漢唐",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2405": {
       "name": "輔信",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2406": {
       "name": "國碩",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2408": {
       "name": "南亞科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2409": {
       "name": "友達",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2412": {
       "name": "中華電",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2413": {
       "name": "環科",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2414": {
       "name": "精技",
@@ -2102,51 +2102,51 @@
     },
     "2415": {
       "name": "錩新",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2417": {
       "name": "圓剛",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2419": {
       "name": "仲琦",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2420": {
       "name": "新巨",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2421": {
       "name": "建準",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2423": {
       "name": "固緯",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2424": {
       "name": "隴華",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2425": {
       "name": "承啟",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2426": {
       "name": "鼎元",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2427": {
       "name": "三商電",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "2428": {
       "name": "興勤",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2429": {
       "name": "銘旺科",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2430": {
       "name": "燦坤",
@@ -2154,195 +2154,195 @@
     },
     "2431": {
       "name": "聯昌",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2432": {
       "name": "倚天酷碁-創",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2433": {
       "name": "互盛電",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2434": {
       "name": "統懋",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2436": {
       "name": "偉詮電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2438": {
       "name": "翔耀",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2439": {
       "name": "美律",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2440": {
       "name": "太空梭",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2441": {
       "name": "超豐",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2442": {
       "name": "新美齊",
-      "industry": "建材營造"
+      "industry": null
     },
     "2444": {
       "name": "兆勁",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2449": {
       "name": "京元電子",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2450": {
       "name": "神腦",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2451": {
       "name": "創見",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2453": {
       "name": "凌群",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "2454": {
       "name": "聯發科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2455": {
       "name": "全新",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2457": {
       "name": "飛宏",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2458": {
       "name": "義隆",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2459": {
       "name": "敦吉",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2460": {
       "name": "建通",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2461": {
       "name": "光群雷",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2462": {
       "name": "良得電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2464": {
       "name": "盟立",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2465": {
       "name": "麗臺",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2466": {
       "name": "冠西電",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2467": {
       "name": "志聖",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2468": {
       "name": "華經",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "2471": {
       "name": "資通",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "2472": {
       "name": "立隆電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2474": {
       "name": "可成",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2476": {
       "name": "鉅祥",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2477": {
       "name": "美隆電",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2478": {
       "name": "大毅",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2480": {
       "name": "敦陽科",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "2481": {
       "name": "強茂",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "2482": {
       "name": "連宇",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2483": {
       "name": "百容",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2484": {
       "name": "希華",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2485": {
       "name": "兆赫",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2486": {
       "name": "一詮",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2488": {
       "name": "漢平",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "2489": {
       "name": "瑞軒",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2491": {
       "name": "吉祥全",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "2492": {
       "name": "華新科",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2493": {
       "name": "揚博",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "2495": {
       "name": "普安",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "2496": {
       "name": "卓越",
-      "industry": "其他"
+      "industry": null
     },
     "2497": {
       "name": "怡利電",
@@ -2350,119 +2350,119 @@
     },
     "2498": {
       "name": "宏達電",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "2501": {
       "name": "國建",
-      "industry": "建材營造"
+      "industry": null
     },
     "2504": {
       "name": "國產",
-      "industry": "建材營造"
+      "industry": null
     },
     "2505": {
       "name": "國揚",
-      "industry": "建材營造"
+      "industry": null
     },
     "2506": {
       "name": "太設",
-      "industry": "建材營造"
+      "industry": null
     },
     "2509": {
       "name": "全坤建",
-      "industry": "建材營造"
+      "industry": null
     },
     "2511": {
       "name": "太子",
-      "industry": "建材營造"
+      "industry": null
     },
     "2514": {
       "name": "龍邦",
-      "industry": "其他"
+      "industry": null
     },
     "2515": {
       "name": "中工",
-      "industry": "建材營造"
+      "industry": null
     },
     "2516": {
       "name": "新建",
-      "industry": "建材營造"
+      "industry": null
     },
     "2520": {
       "name": "冠德",
-      "industry": "建材營造"
+      "industry": null
     },
     "2524": {
       "name": "京城",
-      "industry": "建材營造"
+      "industry": null
     },
     "2527": {
       "name": "宏璟",
-      "industry": "建材營造"
+      "industry": null
     },
     "2528": {
       "name": "皇普",
-      "industry": "建材營造"
+      "industry": null
     },
     "2530": {
       "name": "華建",
-      "industry": "建材營造"
+      "industry": null
     },
     "2534": {
       "name": "宏盛",
-      "industry": "建材營造"
+      "industry": null
     },
     "2535": {
       "name": "達欣工",
-      "industry": "建材營造"
+      "industry": null
     },
     "2536": {
       "name": "宏普",
-      "industry": "建材營造"
+      "industry": null
     },
     "2537": {
       "name": "聯上發",
-      "industry": "建材營造"
+      "industry": null
     },
     "2538": {
       "name": "基泰",
-      "industry": "建材營造"
+      "industry": null
     },
     "2539": {
       "name": "櫻花建",
-      "industry": "建材營造"
+      "industry": null
     },
     "2540": {
       "name": "愛山林",
-      "industry": "建材營造"
+      "industry": null
     },
     "2542": {
       "name": "興富發",
-      "industry": "建材營造"
+      "industry": null
     },
     "2543": {
       "name": "皇昌",
-      "industry": "建材營造"
+      "industry": null
     },
     "2545": {
       "name": "皇翔",
-      "industry": "建材營造"
+      "industry": null
     },
     "2546": {
       "name": "根基",
-      "industry": "建材營造"
+      "industry": null
     },
     "2547": {
       "name": "日勝生",
-      "industry": "建材營造"
+      "industry": null
     },
     "2548": {
       "name": "華固",
-      "industry": "建材營造"
+      "industry": null
     },
     "2597": {
       "name": "潤弘",
-      "industry": "建材營造"
+      "industry": null
     },
     "2601": {
       "name": "益航",
@@ -2510,7 +2510,7 @@
     },
     "2614": {
       "name": "東森",
-      "industry": "其他"
+      "industry": null
     },
     "2615": {
       "name": "萬海",
@@ -2518,7 +2518,7 @@
     },
     "2616": {
       "name": "山隆",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "2617": {
       "name": "台航",
@@ -2618,199 +2618,199 @@
     },
     "2762": {
       "name": "世界健身-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "2801": {
       "name": "彰銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2812": {
       "name": "台中銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2816": {
       "name": "旺旺保",
-      "industry": "金融保險"
+      "industry": null
     },
     "2820": {
       "name": "華票",
-      "industry": "金融保險"
+      "industry": null
     },
     "2832": {
       "name": "台產",
-      "industry": "金融保險"
+      "industry": null
     },
     "2834": {
       "name": "臺企銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2836": {
       "name": "高雄銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2838": {
       "name": "聯邦銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2845": {
       "name": "遠東銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2849": {
       "name": "安泰銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "2850": {
       "name": "新產",
-      "industry": "金融保險"
+      "industry": null
     },
     "2851": {
       "name": "中再保",
-      "industry": "金融保險"
+      "industry": null
     },
     "2852": {
       "name": "第一保",
-      "industry": "金融保險"
+      "industry": null
     },
     "2855": {
       "name": "統一證",
-      "industry": "金融保險"
+      "industry": null
     },
     "2880": {
       "name": "華南金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2881": {
       "name": "富邦金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2882": {
       "name": "國泰金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2883": {
       "name": "凱基金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2884": {
       "name": "玉山金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2885": {
       "name": "元大金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2886": {
       "name": "兆豐金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2887": {
       "name": "台新新光金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2889": {
       "name": "國票金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2890": {
       "name": "永豐金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2891": {
       "name": "中信金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2892": {
       "name": "第一金",
-      "industry": "金融保險"
+      "industry": null
     },
     "2897": {
       "name": "王道銀行",
-      "industry": "金融保險"
+      "industry": null
     },
     "2901": {
       "name": "欣欣",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2903": {
       "name": "遠百",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2904": {
       "name": "匯僑",
-      "industry": "其他"
+      "industry": null
     },
     "2905": {
       "name": "三商",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2906": {
       "name": "高林",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2908": {
       "name": "特力",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2910": {
       "name": "統領",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2911": {
       "name": "麗嬰房",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2912": {
       "name": "統一超",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2913": {
       "name": "農林",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2915": {
       "name": "潤泰全",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2923": {
       "name": "鼎固-KY",
-      "industry": "建材營造"
+      "industry": null
     },
     "2929": {
       "name": "淘帝-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2939": {
       "name": "永邑-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "2945": {
       "name": "三商家購",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "3002": {
       "name": "歐格",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3003": {
       "name": "健和興",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3004": {
       "name": "豐達科",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "3005": {
       "name": "神基",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3006": {
       "name": "晶豪科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3008": {
       "name": "大立光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3010": {
       "name": "華立",
@@ -2818,63 +2818,63 @@
     },
     "3011": {
       "name": "今皓",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3013": {
       "name": "晟銘電",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3014": {
       "name": "聯陽",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3015": {
       "name": "全漢",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3016": {
       "name": "嘉晶",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3017": {
       "name": "奇鋐",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3018": {
       "name": "隆銘綠能",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3019": {
       "name": "亞光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3021": {
       "name": "鴻名",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3022": {
       "name": "威強電",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3023": {
       "name": "信邦",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3024": {
       "name": "憶聲",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3025": {
       "name": "星通",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3026": {
       "name": "禾伸堂",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3027": {
       "name": "盛達",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3028": {
       "name": "增你強",
@@ -2882,19 +2882,19 @@
     },
     "3029": {
       "name": "零壹",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "3030": {
       "name": "德律",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3031": {
       "name": "佰鴻",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3032": {
       "name": "偉訓",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3033": {
       "name": "威健",
@@ -2902,11 +2902,11 @@
     },
     "3034": {
       "name": "聯詠",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3035": {
       "name": "智原",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3036": {
       "name": "文曄",
@@ -2914,43 +2914,43 @@
     },
     "3037": {
       "name": "欣興",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3038": {
       "name": "全台",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3040": {
       "name": "遠見",
-      "industry": "其他"
+      "industry": null
     },
     "3041": {
       "name": "揚智",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3042": {
       "name": "晶技",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3043": {
       "name": "科風",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3044": {
       "name": "健鼎",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3045": {
       "name": "台灣大",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3046": {
       "name": "建碁",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3047": {
       "name": "訊舟",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3048": {
       "name": "益登",
@@ -2958,19 +2958,19 @@
     },
     "3049": {
       "name": "精金",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3050": {
       "name": "鈺德",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3051": {
       "name": "力特",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3052": {
       "name": "夆典",
-      "industry": "建材營造"
+      "industry": null
     },
     "3054": {
       "name": "立萬利",
@@ -2982,39 +2982,39 @@
     },
     "3056": {
       "name": "富華新",
-      "industry": "建材營造"
+      "industry": null
     },
     "3057": {
       "name": "喬鼎",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3058": {
       "name": "立德",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3059": {
       "name": "華晶科",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3060": {
       "name": "銘異",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3062": {
       "name": "建漢",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3090": {
       "name": "日電貿",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3092": {
       "name": "鴻碩",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3094": {
       "name": "聯傑",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3130": {
       "name": "一零四",
@@ -3022,23 +3022,23 @@
     },
     "3135": {
       "name": "凌航",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3138": {
       "name": "耀登",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3149": {
       "name": "正達",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3150": {
       "name": "鈺寶-創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3164": {
       "name": "景岳",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "3167": {
       "name": "大量",
@@ -3046,11 +3046,11 @@
     },
     "3168": {
       "name": "眾福科",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3189": {
       "name": "景碩",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3209": {
       "name": "全科",
@@ -3058,35 +3058,35 @@
     },
     "3229": {
       "name": "晟鈦",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3231": {
       "name": "緯創",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3257": {
       "name": "虹冠電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3266": {
       "name": "昇陽",
-      "industry": "建材營造"
+      "industry": null
     },
     "3296": {
       "name": "勝德",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3305": {
       "name": "昇貿",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3308": {
       "name": "聯德",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3311": {
       "name": "閎暉",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3312": {
       "name": "弘憶股",
@@ -3094,11 +3094,11 @@
     },
     "3321": {
       "name": "同泰",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3338": {
       "name": "泰碩",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3346": {
       "name": "麗清",
@@ -3106,75 +3106,75 @@
     },
     "3356": {
       "name": "奇偶",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3376": {
       "name": "新日興",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3380": {
       "name": "明泰",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3406": {
       "name": "玉晶光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3413": {
       "name": "京鼎",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3416": {
       "name": "融程電",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3419": {
       "name": "譁裕",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3432": {
       "name": "台端",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3437": {
       "name": "榮創",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3443": {
       "name": "創意",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3447": {
       "name": "展達",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3450": {
       "name": "聯鈞",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3481": {
       "name": "群創",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3494": {
       "name": "誠研",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3501": {
       "name": "維熹",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3504": {
       "name": "揚明光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3515": {
       "name": "華擎",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3518": {
       "name": "柏騰",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3528": {
       "name": "安馳",
@@ -3182,127 +3182,127 @@
     },
     "3530": {
       "name": "晶相光",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3532": {
       "name": "台勝科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3533": {
       "name": "嘉澤",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3535": {
       "name": "晶彩科",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3543": {
       "name": "州巧",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3545": {
       "name": "敦泰",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3550": {
       "name": "聯穎",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3557": {
       "name": "嘉威",
-      "industry": "居家生活"
+      "industry": null
     },
     "3563": {
       "name": "牧德",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3576": {
       "name": "聯合再生",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3583": {
       "name": "辛耘",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3588": {
       "name": "通嘉",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3591": {
       "name": "艾笛森",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3592": {
       "name": "瑞鼎",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3593": {
       "name": "力銘",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3596": {
       "name": "智易",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3605": {
       "name": "宏致",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3607": {
       "name": "谷崧",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3617": {
       "name": "碩天",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3622": {
       "name": "洋華",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3645": {
       "name": "達邁",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3652": {
       "name": "精聯",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3653": {
       "name": "健策",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3661": {
       "name": "世芯-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3665": {
       "name": "貿聯-KY",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "3669": {
       "name": "圓展",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3673": {
       "name": "TPK-KY",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3679": {
       "name": "新至陞",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3686": {
       "name": "達能",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3694": {
       "name": "海華",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3701": {
       "name": "大眾控",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3702": {
       "name": "大聯大",
@@ -3310,19 +3310,19 @@
     },
     "3703": {
       "name": "欣陸",
-      "industry": "建材營造"
+      "industry": null
     },
     "3704": {
       "name": "合勤控",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "3705": {
       "name": "永信",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "3706": {
       "name": "神達",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3708": {
       "name": "上緯控股",
@@ -3330,23 +3330,23 @@
     },
     "3711": {
       "name": "日月光投控",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "3712": {
       "name": "永崴投控",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "3714": {
       "name": "富采",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "3715": {
       "name": "定穎投控",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "3716": {
       "name": "中化控股",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "3717": {
       "name": "聯嘉投控",
@@ -3354,63 +3354,63 @@
     },
     "4104": {
       "name": "佳醫",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4106": {
       "name": "雃博",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4108": {
       "name": "懷特",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4119": {
       "name": "旭富",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4133": {
       "name": "亞諾法",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4137": {
       "name": "麗豐-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4142": {
       "name": "國光生",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4148": {
       "name": "全宇生技-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4155": {
       "name": "訊映",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4164": {
       "name": "承業醫",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4169": {
       "name": "泰宗",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4178": {
       "name": "永笙-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4190": {
       "name": "佐登-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4195": {
       "name": "基米-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4306": {
       "name": "炎洲",
-      "industry": "塑膠工業"
+      "industry": null
     },
     "4414": {
       "name": "如興",
@@ -3446,7 +3446,7 @@
     },
     "4536": {
       "name": "拓凱",
-      "industry": "運動休閒"
+      "industry": null
     },
     "4540": {
       "name": "全球傳動",
@@ -3454,7 +3454,7 @@
     },
     "4545": {
       "name": "銘鈺",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4551": {
       "name": "智伸科",
@@ -3518,11 +3518,11 @@
     },
     "4585": {
       "name": "達明",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "4588": {
       "name": "玖鼎電力",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "4590": {
       "name": "富田-創",
@@ -3530,215 +3530,215 @@
     },
     "4720": {
       "name": "德淵",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4722": {
       "name": "國精化",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4736": {
       "name": "泰博",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4737": {
       "name": "華廣",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4739": {
       "name": "康普",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4746": {
       "name": "台耀",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4755": {
       "name": "三福化",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4763": {
       "name": "材料*-KY",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4764": {
       "name": "雙鍵",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4766": {
       "name": "南寶",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4770": {
       "name": "上品",
-      "industry": "化學生技醫療"
+      "industry": null
     },
     "4771": {
       "name": "望隼",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "4807": {
       "name": "日成-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "4904": {
       "name": "遠傳",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "4906": {
       "name": "正文",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "4912": {
       "name": "聯德控股-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4915": {
       "name": "致伸",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4916": {
       "name": "事欣科",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "4919": {
       "name": "新唐",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "4927": {
       "name": "泰鼎-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4930": {
       "name": "燦星網",
-      "industry": "電器電纜"
+      "industry": null
     },
     "4934": {
       "name": "太極",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4935": {
       "name": "茂林-KY",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4938": {
       "name": "和碩",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "4942": {
       "name": "嘉彰",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4943": {
       "name": "康控-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4949": {
       "name": "有成精密",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4952": {
       "name": "凌通",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "4956": {
       "name": "光鋐",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4958": {
       "name": "臻鼎-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4960": {
       "name": "誠美材",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4961": {
       "name": "天鈺",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "4967": {
       "name": "十銓",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "4968": {
       "name": "立積",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "4976": {
       "name": "佳凌",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "4977": {
       "name": "眾達-KY",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "4989": {
       "name": "榮科",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "4994": {
       "name": "傳奇",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "4999": {
       "name": "鑫禾",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "5007": {
       "name": "三星",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "5203": {
       "name": "訊連",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "5215": {
       "name": "科嘉-KY",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "5222": {
       "name": "全訊",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "5225": {
       "name": "東科-KY",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "5234": {
       "name": "達興材料",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "5236": {
       "name": "凌陽創新",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "5243": {
       "name": "乙盛-KY",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "5244": {
       "name": "弘凱",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "5258": {
       "name": "虹堡",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "5269": {
       "name": "祥碩",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "5283": {
       "name": "禾聯碩",
-      "industry": "電器電纜"
+      "industry": null
     },
     "5284": {
       "name": "jpp-KY",
-      "industry": "其他"
+      "industry": null
     },
     "5285": {
       "name": "界霖",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "5288": {
       "name": "豐祥-KY",
@@ -3750,11 +3750,11 @@
     },
     "5306": {
       "name": "桂盟",
-      "industry": "運動休閒"
+      "industry": null
     },
     "5388": {
       "name": "中磊",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "5434": {
       "name": "崇越",
@@ -3762,55 +3762,55 @@
     },
     "5469": {
       "name": "瀚宇博",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "5471": {
       "name": "松翰",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "5484": {
       "name": "慧友",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "5515": {
       "name": "建國",
-      "industry": "建材營造"
+      "industry": null
     },
     "5519": {
       "name": "隆大",
-      "industry": "建材營造"
+      "industry": null
     },
     "5521": {
       "name": "工信",
-      "industry": "建材營造"
+      "industry": null
     },
     "5522": {
       "name": "遠雄",
-      "industry": "建材營造"
+      "industry": null
     },
     "5525": {
       "name": "順天",
-      "industry": "建材營造"
+      "industry": null
     },
     "5531": {
       "name": "鄉林",
-      "industry": "建材營造"
+      "industry": null
     },
     "5533": {
       "name": "皇鼎",
-      "industry": "建材營造"
+      "industry": null
     },
     "5534": {
       "name": "長虹",
-      "industry": "建材營造"
+      "industry": null
     },
     "5538": {
       "name": "東明-KY",
-      "industry": null
+      "industry": "鋼鐵工業"
     },
     "5546": {
       "name": "永固-KY",
-      "industry": "建材營造"
+      "industry": null
     },
     "5607": {
       "name": "遠雄港",
@@ -3826,95 +3826,95 @@
     },
     "5871": {
       "name": "中租-KY",
-      "industry": "其他"
+      "industry": null
     },
     "5876": {
       "name": "上海商銀",
-      "industry": "金融保險"
+      "industry": null
     },
     "5880": {
       "name": "合庫金",
-      "industry": "金融保險"
+      "industry": null
     },
     "5906": {
       "name": "台南-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "5907": {
       "name": "大洋-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "6005": {
       "name": "群益證",
-      "industry": "金融保險"
+      "industry": null
     },
     "6024": {
       "name": "群益期",
-      "industry": "金融保險"
+      "industry": null
     },
     "6108": {
       "name": "競國",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6112": {
       "name": "邁達特",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "6115": {
       "name": "鎰勝",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6116": {
       "name": "彩晶",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6117": {
       "name": "迎廣",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6120": {
       "name": "達運",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6128": {
       "name": "上福",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6133": {
       "name": "金橋",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6136": {
       "name": "富爾特",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6139": {
       "name": "亞翔",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6141": {
       "name": "柏承",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6142": {
       "name": "友勁",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6152": {
       "name": "百一",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6153": {
       "name": "嘉聯益",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6155": {
       "name": "鈞寶",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6164": {
       "name": "華興",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6165": {
       "name": "浪凡",
@@ -3922,27 +3922,27 @@
     },
     "6166": {
       "name": "凌華",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6168": {
       "name": "宏齊",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6176": {
       "name": "瑞儀",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6177": {
       "name": "達麗",
-      "industry": "建材營造"
+      "industry": null
     },
     "6183": {
       "name": "關貿",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "6184": {
       "name": "大豐電",
-      "industry": "其他"
+      "industry": null
     },
     "6189": {
       "name": "豐藝",
@@ -3950,107 +3950,107 @@
     },
     "6191": {
       "name": "精成科",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6192": {
       "name": "巨路",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6196": {
       "name": "帆宣",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6197": {
       "name": "佳必琪",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6201": {
       "name": "亞弘電",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6202": {
       "name": "盛群",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6205": {
       "name": "詮欣",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6206": {
       "name": "飛捷",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6209": {
       "name": "今國光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6213": {
       "name": "聯茂",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6214": {
       "name": "精誠",
-      "industry": "資訊服務業"
+      "industry": "電子工業"
     },
     "6215": {
       "name": "和椿",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6216": {
       "name": "居易",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6224": {
       "name": "聚鼎",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6225": {
       "name": "天瀚",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6226": {
       "name": "光鼎",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6230": {
       "name": "尼得科超眾",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6235": {
       "name": "華孚",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6239": {
       "name": "力成",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6243": {
       "name": "迅杰",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6257": {
       "name": "矽格",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6269": {
       "name": "台郡",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6271": {
       "name": "同欣電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6272": {
       "name": "驊陞",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6277": {
       "name": "宏正",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6278": {
       "name": "台表科",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6281": {
       "name": "全國電",
@@ -4058,151 +4058,151 @@
     },
     "6282": {
       "name": "康舒",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6283": {
       "name": "淳安",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6285": {
       "name": "啟碁",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6405": {
       "name": "悅城",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6409": {
       "name": "旭隼",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6412": {
       "name": "群電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6414": {
       "name": "樺漢",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6415": {
       "name": "矽力*-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6416": {
       "name": "瑞祺電通",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6426": {
       "name": "統新",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6431": {
       "name": "光麗-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6438": {
       "name": "迅得",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6442": {
       "name": "光聖",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6443": {
       "name": "元晶",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6446": {
       "name": "藥華藥",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6449": {
       "name": "鈺邦",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6451": {
       "name": "訊芯-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6456": {
       "name": "GIS-KY",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6464": {
       "name": "台數科",
-      "industry": "其他"
+      "industry": null
     },
     "6467": {
       "name": "泰合",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6472": {
       "name": "保瑞",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6477": {
       "name": "安集",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6491": {
       "name": "晶碩",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6504": {
       "name": "南六",
-      "industry": "其他"
+      "industry": null
     },
     "6505": {
       "name": "台塑化",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "6515": {
       "name": "穎崴",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6525": {
       "name": "捷敏-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6526": {
       "name": "達發",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6531": {
       "name": "愛普*",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6533": {
       "name": "晶心科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6534": {
       "name": "正瀚-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6541": {
       "name": "泰福-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6550": {
       "name": "北極星藥業-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6552": {
       "name": "易華電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6558": {
       "name": "興能高",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6573": {
       "name": "虹揚-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6579": {
       "name": "研揚",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6581": {
       "name": "鋼聯",
@@ -4214,23 +4214,23 @@
     },
     "6585": {
       "name": "鼎基",
-      "industry": "其他"
+      "industry": null
     },
     "6589": {
       "name": "台康生技",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6591": {
       "name": "動力-KY",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6592": {
       "name": "和潤企業",
-      "industry": "其他"
+      "industry": null
     },
     "6598": {
       "name": "ABC-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6605": {
       "name": "帝寶",
@@ -4246,7 +4246,7 @@
     },
     "6625": {
       "name": "必應",
-      "industry": "其他"
+      "industry": null
     },
     "6641": {
       "name": "基士德-KY",
@@ -4254,43 +4254,43 @@
     },
     "6645": {
       "name": "金萬林-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6655": {
       "name": "科定",
-      "industry": "其他"
+      "industry": null
     },
     "6657": {
       "name": "華安",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6658": {
       "name": "聯策",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6666": {
       "name": "羅麗芬-KY",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6668": {
       "name": "中揚光",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6669": {
       "name": "緯穎",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6670": {
       "name": "復盛應用",
-      "industry": "運動休閒"
+      "industry": null
     },
     "6671": {
       "name": "三能-KY",
-      "industry": "居家生活"
+      "industry": null
     },
     "6672": {
       "name": "騰輝電子-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6674": {
       "name": "鋐寶科技",
@@ -4302,39 +4302,39 @@
     },
     "6691": {
       "name": "洋基工程",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6695": {
       "name": "芯鼎",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6698": {
       "name": "旭暉應材",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6706": {
       "name": "惠特",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6715": {
       "name": "嘉基",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6719": {
       "name": "力智",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6722": {
       "name": "輝創",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6742": {
       "name": "澤米",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6743": {
       "name": "安普新",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6753": {
       "name": "龍德造船",
@@ -4342,11 +4342,11 @@
     },
     "6754": {
       "name": "匯僑設計",
-      "industry": "居家生活"
+      "industry": null
     },
     "6756": {
       "name": "威鋒電子",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6757": {
       "name": "台灣虎航",
@@ -4354,11 +4354,11 @@
     },
     "6768": {
       "name": "志強-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "6770": {
       "name": "力積電",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6771": {
       "name": "平和環保-創",
@@ -4370,15 +4370,15 @@
     },
     "6781": {
       "name": "AES-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6782": {
       "name": "視陽",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6789": {
       "name": "采鈺",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6790": {
       "name": "永豐實",
@@ -4386,63 +4386,63 @@
     },
     "6792": {
       "name": "詠業",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6794": {
       "name": "向榮生技",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6796": {
       "name": "晉弘",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6799": {
       "name": "來頡",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6805": {
       "name": "富世達",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6807": {
       "name": "峰源-KY",
-      "industry": "居家生活"
+      "industry": null
     },
     "6830": {
       "name": "汎銓",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "6831": {
       "name": "邁科",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6834": {
       "name": "天二科技",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6835": {
       "name": "圓裕",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6838": {
       "name": "台新藥",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6854": {
       "name": "錼創科技-KY創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6861": {
       "name": "睿生光電",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6862": {
       "name": "三集瑞-KY",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6863": {
       "name": "永道-KY",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "6869": {
       "name": "雲豹能源",
@@ -4454,7 +4454,7 @@
     },
     "6885": {
       "name": "全福生技",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6887": {
       "name": "寶綠特-KY",
@@ -4462,11 +4462,11 @@
     },
     "6890": {
       "name": "來億-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "6901": {
       "name": "鑽石投資",
-      "industry": "其他"
+      "industry": null
     },
     "6902": {
       "name": "GOGOLOOK",
@@ -4482,27 +4482,27 @@
     },
     "6909": {
       "name": "創控",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6914": {
       "name": "阜爾運通",
-      "industry": "其他"
+      "industry": null
     },
     "6916": {
       "name": "華凌",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "6918": {
       "name": "愛派司",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6919": {
       "name": "康霈*",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6921": {
       "name": "嘉雨思-創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6923": {
       "name": "中台",
@@ -4510,31 +4510,31 @@
     },
     "6924": {
       "name": "榮惠-KY創",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "6928": {
       "name": "攸泰科技",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6931": {
       "name": "青松健康",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6933": {
       "name": "AMAX-KY",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "6934": {
       "name": "心誠鎂",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6936": {
       "name": "永鴻生技",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6937": {
       "name": "天虹",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6944": {
       "name": "兆聯實業",
@@ -4546,7 +4546,7 @@
     },
     "6949": {
       "name": "沛爾*-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6951": {
       "name": "青新-創",
@@ -4554,27 +4554,27 @@
     },
     "6952": {
       "name": "大武山",
-      "industry": "其他"
+      "industry": null
     },
     "6955": {
       "name": "邦睿生技-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "6957": {
       "name": "裕慶-KY",
-      "industry": "其他"
+      "industry": null
     },
     "6958": {
       "name": "日盛台駿",
-      "industry": "其他"
+      "industry": null
     },
     "6962": {
       "name": "奕力-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "6965": {
       "name": "中傑-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "6969": {
       "name": "成信實業*-創",
@@ -4594,11 +4594,11 @@
     },
     "7631": {
       "name": "聚賢研發-創",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "7689": {
       "name": "大鵬科CLMX",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "7705": {
       "name": "三商餐飲",
@@ -4606,11 +4606,11 @@
     },
     "7710": {
       "name": "東擎科技",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "7711": {
       "name": "永擎",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "7721": {
       "name": "微程式",
@@ -4622,7 +4622,7 @@
     },
     "7730": {
       "name": "暉盛-創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7732": {
       "name": "金興精密",
@@ -4638,7 +4638,7 @@
     },
     "7749": {
       "name": "意騰-KY",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7750": {
       "name": "新代",
@@ -4654,15 +4654,15 @@
     },
     "7768": {
       "name": "頌勝科技",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7769": {
       "name": "鴻勁",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7780": {
       "name": "大研生醫*",
-      "industry": "食品工業"
+      "industry": null
     },
     "7786": {
       "name": "東方風能",
@@ -4670,27 +4670,27 @@
     },
     "7788": {
       "name": "松川精密",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "7791": {
       "name": "皇家可口",
-      "industry": "食品工業"
+      "industry": null
     },
     "7795": {
       "name": "長廣",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "7799": {
       "name": "禾榮科",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "7803": {
       "name": "雲象科技-創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "7812": {
       "name": "稜研科技*-創",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "7818": {
       "name": "溢泰實業",
@@ -4702,7 +4702,7 @@
     },
     "7822": {
       "name": "倍利科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7823": {
       "name": "奧義賽博-KY創",
@@ -4710,7 +4710,7 @@
     },
     "7827": {
       "name": "漢康-KY創",
-      "industry": "生技醫療業"
+      "industry": null
     },
     "7835": {
       "name": "永悅健康-創",
@@ -4718,63 +4718,63 @@
     },
     "7843": {
       "name": "英柏得",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "7855": {
       "name": "和運租車",
-      "industry": "其他"
+      "industry": null
     },
     "7861": {
       "name": "貝爾威勒",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "7867": {
       "name": "特力屋",
-      "industry": "居家生活"
+      "industry": null
     },
     "7874": {
       "name": "禾碩康-KY",
-      "industry": "其他"
+      "industry": null
     },
     "7901": {
       "name": "大大寬頻",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "8011": {
       "name": "台通",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "8016": {
       "name": "矽創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8021": {
       "name": "尖點",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "8028": {
       "name": "昇陽半導體",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8033": {
       "name": "雷虎",
-      "industry": "其他"
+      "industry": null
     },
     "8039": {
       "name": "台虹",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "8045": {
       "name": "達運光電",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "8046": {
       "name": "南電",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "8058": {
       "name": "耐特",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "8070": {
       "name": "長華*",
@@ -4786,27 +4786,27 @@
     },
     "8081": {
       "name": "致新",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8101": {
       "name": "華冠",
-      "industry": "通信網路業"
+      "industry": "電子工業"
     },
     "8103": {
       "name": "瀚荃",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "8104": {
       "name": "錸寶",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "8105": {
       "name": "凌巨",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "8110": {
       "name": "華東",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8112": {
       "name": "至上",
@@ -4814,39 +4814,39 @@
     },
     "8114": {
       "name": "振樺電",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "8131": {
       "name": "福懋科",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8150": {
       "name": "南茂",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8162": {
       "name": "微矽電子-創",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8163": {
       "name": "達方",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "8201": {
       "name": "無敵",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "8210": {
       "name": "勤誠",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "8213": {
       "name": "志超",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "8215": {
       "name": "明基材",
-      "industry": "光電業"
+      "industry": "電子工業"
     },
     "8222": {
       "name": "寶一",
@@ -4854,15 +4854,15 @@
     },
     "8249": {
       "name": "菱光",
-      "industry": "電子工業"
+      "industry": "電子零組件業"
     },
     "8261": {
       "name": "富鼎",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8271": {
       "name": "宇瞻",
-      "industry": "半導體業"
+      "industry": "電子工業"
     },
     "8341": {
       "name": "日友",
@@ -4878,11 +4878,11 @@
     },
     "8404": {
       "name": "百和興業-KY",
-      "industry": "其他"
+      "industry": null
     },
     "8411": {
       "name": "福貞-KY",
-      "industry": "其他"
+      "industry": null
     },
     "8422": {
       "name": "可寧衛*",
@@ -4890,7 +4890,7 @@
     },
     "8429": {
       "name": "金麗-KY",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "8438": {
       "name": "昶昕",
@@ -4898,11 +4898,11 @@
     },
     "8442": {
       "name": "威宏-KY",
-      "industry": "其他"
+      "industry": null
     },
     "8443": {
       "name": "阿瘦",
-      "industry": null
+      "industry": "貿易百貨"
     },
     "8454": {
       "name": "富邦媒",
@@ -4910,23 +4910,23 @@
     },
     "8462": {
       "name": "柏文",
-      "industry": "運動休閒"
+      "industry": null
     },
     "8463": {
       "name": "潤泰材",
-      "industry": "其他"
+      "industry": null
     },
     "8464": {
       "name": "億豐",
-      "industry": "居家生活"
+      "industry": null
     },
     "8466": {
       "name": "美吉吉-KY",
-      "industry": "其他"
+      "industry": null
     },
     "8467": {
       "name": "波力-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "8473": {
       "name": "山林水",
@@ -4938,15 +4938,15 @@
     },
     "8478": {
       "name": "東哥遊艇",
-      "industry": "運動休閒"
+      "industry": null
     },
     "8481": {
       "name": "政伸",
-      "industry": "其他"
+      "industry": null
     },
     "8482": {
       "name": "商億-KY",
-      "industry": "居家生活"
+      "industry": null
     },
     "8487": {
       "name": "愛爾達-創",
@@ -4954,19 +4954,19 @@
     },
     "8488": {
       "name": "吉源-KY",
-      "industry": "其他"
+      "industry": null
     },
     "8499": {
       "name": "鼎炫-KY",
-      "industry": "電子工業"
+      "industry": "其他電子業"
     },
     "8908": {
       "name": "欣雄",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "8926": {
       "name": "台汽電",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "8940": {
       "name": "新天地",
@@ -4994,87 +4994,87 @@
     },
     "9802": {
       "name": "鈺齊-KY",
-      "industry": "運動休閒"
+      "industry": null
     },
     "9902": {
       "name": "台火",
-      "industry": "其他"
+      "industry": null
     },
     "9904": {
       "name": "寶成",
-      "industry": "運動休閒"
+      "industry": null
     },
     "9905": {
       "name": "大華",
-      "industry": "其他"
+      "industry": null
     },
     "9906": {
       "name": "欣巴巴",
-      "industry": "建材營造"
+      "industry": null
     },
     "9907": {
       "name": "統一實",
-      "industry": "其他"
+      "industry": null
     },
     "9908": {
       "name": "大台北",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "9910": {
       "name": "豐泰",
-      "industry": "運動休閒"
+      "industry": null
     },
     "9911": {
       "name": "櫻花",
-      "industry": "居家生活"
+      "industry": null
     },
     "9912": {
       "name": "偉聯",
-      "industry": "電腦及週邊設備業"
+      "industry": "電子工業"
     },
     "9914": {
       "name": "美利達",
-      "industry": "運動休閒"
+      "industry": null
     },
     "9917": {
       "name": "中保科",
-      "industry": "其他"
+      "industry": null
     },
     "9918": {
       "name": "欣天然",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "9919": {
       "name": "康那香",
-      "industry": "其他"
+      "industry": null
     },
     "9921": {
       "name": "巨大",
-      "industry": "運動休閒"
+      "industry": null
     },
     "9924": {
       "name": "福興",
-      "industry": "居家生活"
+      "industry": null
     },
     "9925": {
       "name": "新保",
-      "industry": "其他"
+      "industry": null
     },
     "9926": {
       "name": "新海",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "9927": {
       "name": "泰銘",
-      "industry": "其他"
+      "industry": null
     },
     "9928": {
       "name": "中視",
-      "industry": "其他"
+      "industry": null
     },
     "9929": {
       "name": "秋雨",
-      "industry": "其他"
+      "industry": null
     },
     "9930": {
       "name": "中聯資源",
@@ -5082,43 +5082,43 @@
     },
     "9931": {
       "name": "欣高",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "9933": {
       "name": "中鼎",
-      "industry": "其他"
+      "industry": null
     },
     "9934": {
       "name": "成霖",
-      "industry": "居家生活"
+      "industry": null
     },
     "9935": {
       "name": "慶豐富",
-      "industry": "居家生活"
+      "industry": null
     },
     "9937": {
       "name": "全國",
-      "industry": "油電燃氣業"
+      "industry": null
     },
     "9938": {
       "name": "百和",
-      "industry": "其他"
+      "industry": null
     },
     "9939": {
       "name": "宏全",
-      "industry": "其他"
+      "industry": null
     },
     "9940": {
       "name": "信義",
-      "industry": "其他"
+      "industry": null
     },
     "9941": {
       "name": "裕融",
-      "industry": "其他"
+      "industry": null
     },
     "9942": {
       "name": "茂順",
-      "industry": "其他"
+      "industry": null
     },
     "9943": {
       "name": "好樂迪",
@@ -5126,15 +5126,15 @@
     },
     "9944": {
       "name": "新麗",
-      "industry": "其他"
+      "industry": null
     },
     "9945": {
       "name": "潤泰新",
-      "industry": "其他"
+      "industry": null
     },
     "9946": {
       "name": "三發地產",
-      "industry": "建材營造"
+      "industry": null
     },
     "9955": {
       "name": "佳龍",
@@ -5142,7 +5142,7 @@
     },
     "9958": {
       "name": "世紀鋼",
-      "industry": null
+      "industry": "鋼鐵工業"
     }
   }
 }
